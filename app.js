@@ -8,7 +8,7 @@ function parseItem(value){const match=String(value||'').match(/^(book|image|vide
 function frameIndex(id){return Array.from(String(id||'')).reduce((sum,c)=>sum+c.charCodeAt(0),0)%4;}
 function asset(path){const script=document.querySelector('script[src^="app.js"]');return new URL(path,new URL('./',script?script.src:location.href)).href;}
 function coverFace(book){return book.cover?`<img src="${escapeText(asset('media/cover/'+book.id))}" alt="Обложка: ${escapeText(book.title)}" loading="lazy">`:`<span class="cover-placeholder">${escapeText(book.title)}</span>`;}
-function setReading(value){document.body.classList.toggle('reading',value);const hearth=document.querySelector('#hearth');if(hearth)hearth.hidden=value;}
+function setReading(value){readerNode.classList.remove('pdf-expanded');document.body.classList.toggle('reading',value);const hearth=document.querySelector('#hearth');if(hearth)hearth.hidden=value;}
 function showShelf(data){
  document.title='lecmedea.libary';
  setReading(false);readerNode.hidden=true;readerNode.innerHTML='';shelfNode.hidden=false;
@@ -32,10 +32,11 @@ function showItem(data,item,push=false){
  if(push)history.pushState({item},'',bookLocation(item));
  const title=book?book.title:clip.title;
  let content='';
- if(book){const pdf=escapeText(asset('media/book/'+book.id));content=`<div class="reader-heading">${book.cover?`<img class="reader-cover" src="${escapeText(asset('media/cover/'+book.id))}" alt="Обложка: ${escapeText(title)}">`:'<div></div>'}<div><h1>${escapeText(title)}</h1><div class="credits">${credit('Год',book.year)}${credit('Авторы',book.authors||book.author)}${credit('Сценаристы',book.writers)}${credit('Художники',book.artists)}</div></div></div>${book.description?`<p class="reader-description">${escapeText(book.description)}</p>`:''}<div class="reader-tools"><a href="${pdf}" target="_blank" rel="noopener">Открыть PDF отдельно</a><a href="${pdf}" download>Скачать PDF</a><span>Если встроенный просмотр недоступен, откройте файл отдельно.</span></div><iframe src="${pdf}" title="${escapeText(title)} — PDF" allowfullscreen></iframe>`;}
+ if(book){const pdf=escapeText(asset('media/book/'+book.id));content=`<div class="reader-heading">${book.cover?`<img class="reader-cover" src="${escapeText(asset('media/cover/'+book.id))}" alt="Обложка: ${escapeText(title)}">`:'<div></div>'}<div><h1>${escapeText(title)}</h1><div class="credits">${credit('Год',book.year)}${credit('Авторы',book.authors||book.author)}${credit('Сценаристы',book.writers)}${credit('Художники',book.artists)}</div></div></div>${book.description?`<p class="reader-description">${escapeText(book.description)}</p>`:''}<div class="reader-tools"><button type="button" id="pdfExpand" aria-pressed="false">Развернуть PDF</button><a href="${pdf}" download>Скачать PDF</a><span>PDF можно развернуть или скачать на устройство.</span></div><iframe src="${pdf}" title="${escapeText(title)} — PDF" allowfullscreen></iframe>`;}
  else{const file=escapeText(asset('media/clip/'+clip.id));const element={image:`<img src="${file}" alt="${escapeText(title)}">`,video:`<video controls playsinline preload="metadata" src="${file}"></video>`,audio:`<audio controls preload="metadata" src="${file}"></audio>`}[clip.kind];content=`<h1>${escapeText(title)}</h1>${element||''}`;}
  readerNode.innerHTML=`<button type="button" class="back" id="shelfBack">← На все полки</button>${content}`;
  document.querySelector('#shelfBack').addEventListener('click',()=>backToShelves(data));
+ const expand=document.querySelector('#pdfExpand');if(expand)expand.addEventListener('click',()=>{const active=readerNode.classList.toggle('pdf-expanded');expand.setAttribute('aria-pressed',String(active));expand.textContent=active?'Вернуть к описанию':'Развернуть PDF';});
  readerNode.scrollIntoView({behavior:'auto',block:'start'});document.title=title+' — lecmedea.libary';
 }
 shelfNode.addEventListener('click',event=>{
