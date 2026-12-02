@@ -1,107 +1,52 @@
 'use strict';
-const shelfNode = document.querySelector('#shelf');
-const readerNode = document.querySelector('#reader');
-const SHELVES = [
-  ['comics', 'Комиксы'],
-  ['fiction', 'Художественная литература'],
-  ['work', 'Рабочая литература'],
-  ['ai', 'Научные, пользовательские и рекомендательные материалы по ИИ'],
-  ['hiphop', 'Всё о хип-хопе'],
-  ['mix', 'Всё подряд'],
-];
-
-function escapeText(value) {
-  return String(value || '').replace(/[&<>"']/g, char => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[char]));
+const shelfNode=document.querySelector('#shelf'),readerNode=document.querySelector('#reader');
+const SHELVES=[['comics','Комиксы'],['fiction','Художественная литература'],['work','Рабочая литература'],['ai','Научные, пользовательские и рекомендательные материалы по ИИ'],['hiphop','Всё о хип-хопе'],['mix','Энциклопедия: всё подряд']];
+let libraryData=null;
+function escapeText(value){return String(value||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function startParam(){let native='';try{native=window.WebApp?.initDataUnsafe?.start_param||'';}catch{}return String(native||new URLSearchParams(location.search).get('item')||'');}
+function parseItem(value){const match=String(value||'').match(/^(book|image|video|audio)-([bc][0-9a-f]{32})$/);return match?{kind:match[1],id:match[2]}:null;}
+function frameIndex(id){return Array.from(String(id||'')).reduce((sum,c)=>sum+c.charCodeAt(0),0)%4;}
+function asset(path){const script=document.querySelector('script[src^="app.js"]');return new URL(path,new URL('./',script?script.src:location.href)).href;}
+function coverFace(book){return book.cover?`<img src="${escapeText(asset('media/cover/'+book.id))}" alt="Обложка: ${escapeText(book.title)}" loading="lazy">`:`<span class="cover-placeholder">${escapeText(book.title)}</span>`;}
+function setReading(value){document.body.classList.toggle('reading',value);const hearth=document.querySelector('#hearth');if(hearth)hearth.hidden=value;}
+function showShelf(data){
+ document.title='lecmedea.libary';
+ setReading(false);readerNode.hidden=true;readerNode.innerHTML='';shelfNode.hidden=false;
+ const query=(document.querySelector('#bookSearch')?.value||'').trim().toLocaleLowerCase('ru');
+ const all=data.books||[],books=all.filter(b=>[b.title,b.authors,b.author,b.description,b.year].filter(Boolean).join(' ').toLocaleLowerCase('ru').includes(query));
+ const counter=document.querySelector('#catalogCount');if(counter)counter.textContent=query?`Найдено: ${books.length}`:`Изданий на полках: ${all.length}`;
+ shelfNode.innerHTML=SHELVES.map(([key,title],index)=>{
+  const selected=books.filter(b=>(b.shelf||'mix')===key);
+  const cards=selected.map(b=>`<button type="button" class="issue frame-${frameIndex(b.id)}" data-kind="book" data-id="${escapeText(b.id)}" aria-label="Читать: ${escapeText(b.title)}"><span class="book-object">${coverFace(b)}</span><strong>${escapeText(b.title)}</strong></button>`).join('');
+  return `<section class="rail shelf-${key}" id="shelf-${key}" aria-label="${escapeText(title)}"><header class="rail-head"><div class="rail-title"><span class="shelf-number">${index+1}</span><div><h2>${escapeText(title)}</h2><div class="rail-count">Изданий: ${selected.length}</div></div></div><div class="rail-nav"><button type="button" data-scroll="${key}" data-dir="-1" aria-label="${escapeText(title)}: листать влево">←</button><button type="button" data-scroll="${key}" data-dir="1" aria-label="${escapeText(title)}: листать вправо">→</button></div></header><div class="track" data-rail="${key}">${cards||`<p class="empty-note">${query?'На этой полке ничего не найдено.':'Здесь начинается следующая история.'}<small>${query?'Попробуйте другое название или автора.':'Новые издания появятся после добавления в библиотеку.'}</small></p>`}</div></section>`;
+ }).join('');
 }
-
-function startParam() {
-  const fromQuery = new URLSearchParams(location.search).get('item') || '';
-  let fromApp = '';
-  try {
-    fromApp = window.WebApp && window.WebApp.initDataUnsafe && window.WebApp.initDataUnsafe.start_param || '';
-  } catch (error) {
-    fromApp = '';
-  }
-  return String(fromApp || fromQuery);
+function credit(label,value){return String(value||'').trim()?`<p><b>${escapeText(label)}.</b> ${escapeText(value)}</p>`:'';}
+function bookLocation(item){const url=new URL(location.href);if(item)url.searchParams.set('item',item.kind+'-'+item.id);else url.searchParams.delete('item');url.hash='';return url;}
+function backToShelves(data,push=true){if(push)history.pushState({},'',bookLocation(null));showShelf(data);shelfNode.focus({preventScroll:true});}
+function showItem(data,item,push=false){
+ const book=item.kind==='book'?(data.books||[]).find(b=>b.id===item.id):null;
+ const clip=item.kind==='book'?null:(data.clips||[]).find(c=>c.id===item.id&&c.kind===item.kind);
+ shelfNode.hidden=true;readerNode.hidden=false;setReading(true);
+ if(!book&&!clip){readerNode.innerHTML='<div class="reader-error"><h1>Издание пока недоступно</h1><p>Его нет в текущем каталоге. Возможно, библиотека ещё обновляется.</p><button type="button" class="back" id="shelfBack">На все полки</button></div>';document.querySelector('#shelfBack').addEventListener('click',()=>backToShelves(data));return;}
+ if(push)history.pushState({item},'',bookLocation(item));
+ const title=book?book.title:clip.title;
+ let content='';
+ if(book){const pdf=escapeText(asset('media/book/'+book.id));content=`<div class="reader-heading">${book.cover?`<img class="reader-cover" src="${escapeText(asset('media/cover/'+book.id))}" alt="Обложка: ${escapeText(title)}">`:'<div></div>'}<div><h1>${escapeText(title)}</h1><div class="credits">${credit('Год',book.year)}${credit('Авторы',book.authors||book.author)}${credit('Сценаристы',book.writers)}${credit('Художники',book.artists)}</div></div></div>${book.description?`<p class="reader-description">${escapeText(book.description)}</p>`:''}<div class="reader-tools"><a href="${pdf}" target="_blank" rel="noopener">Открыть PDF отдельно</a><a href="${pdf}" download>Скачать PDF</a><span>Если встроенный просмотр недоступен, откройте файл отдельно.</span></div><iframe src="${pdf}" title="${escapeText(title)} — PDF" allowfullscreen></iframe>`;}
+ else{const file=escapeText(asset('media/clip/'+clip.id));const element={image:`<img src="${file}" alt="${escapeText(title)}">`,video:`<video controls playsinline preload="metadata" src="${file}"></video>`,audio:`<audio controls preload="metadata" src="${file}"></audio>`}[clip.kind];content=`<h1>${escapeText(title)}</h1>${element||''}`;}
+ readerNode.innerHTML=`<button type="button" class="back" id="shelfBack">← На все полки</button>${content}`;
+ document.querySelector('#shelfBack').addEventListener('click',()=>backToShelves(data));
+ readerNode.scrollIntoView({behavior:'auto',block:'start'});document.title=title+' — lecmedea.libary';
 }
-
-function parseItem(value) {
-  const text = String(value || '');
-  const cut = text.indexOf('-');
-  if (cut < 1) return null;
-  const kind = text.slice(0, cut);
-  const id = text.slice(cut + 1);
-  if (!['book', 'image', 'video', 'audio'].includes(kind) || !/^[bc][0-9a-f]{32}$/.test(id)) return null;
-  return {kind, id};
-}
-
-function frameIndex(id) {
-  let total = 0;
-  const text = String(id || '');
-  for (let index = 0; index < text.length; index += 1) total += text.charCodeAt(index);
-  return total % 4;
-}
-
-function asset(path) {
-  const script = document.querySelector('script[src^="app.js"]');
-  return new URL(path, new URL('./', script ? script.src : location.href)).href;
-}
-
-function coverFace(book) {
-  if (book.cover) return `<img src="${escapeText(asset('media/cover/' + book.id))}" alt="">`;
-  return '<span class="halftone"></span>';
-}
-
-function showShelf(data) {
-  readerNode.hidden = true;
-  readerNode.innerHTML = '';
-  shelfNode.hidden = false;
-  const books = data.books || [];
-  shelfNode.innerHTML = SHELVES.map(([key, title]) => {
-    const cards = books.filter(book => (book.shelf || 'mix') === key).map(book => `<button type="button" class="issue frame-${frameIndex(book.id)}" data-kind="book" data-id="${escapeText(book.id)}">${coverFace(book)}<strong>${escapeText(book.title)}</strong></button>`).join('');
-    return `<section class="rail shelf-${key}"><div class="rail-head"><h2>${escapeText(title)}</h2><div class="rail-nav"><button type="button" data-scroll="${key}" data-dir="-1" aria-label="Листать влево">←</button><button type="button" data-scroll="${key}" data-dir="1" aria-label="Листать вправо">→</button></div></div><div class="track" data-rail="${key}">${cards || '<p class="empty-note">Полка ждёт файлы из раздела «Мини-приложения».</p>'}</div></section>`;
-  }).join('');
-}
-
-function credit(label, value) {
-  const text = String(value || '').trim();
-  if (!text) return '';
-  return `<p><b>${escapeText(label)}.</b> ${escapeText(text)}</p>`;
-}
-
-function showItem(data, item) {
-  const book = item.kind === 'book' ? (data.books || []).find(row => row.id === item.id) : null;
-  const clip = item.kind === 'book' ? null : (data.clips || []).find(row => row.id === item.id && row.kind === item.kind);
-  if (!book && !clip) {
-    showShelf(data);
-    return;
-  }
-  shelfNode.hidden = true;
-  readerNode.hidden = false;
-  const title = book ? book.title : clip.title;
-  const about = book ? `${credit('Описание', book.description)}${credit('Год', book.year)}${credit('Авторы', book.authors || book.author)}${credit('Сценаристы', book.writers)}${credit('Художники', book.artists)}<iframe src="${escapeText(asset('media/book/' + book.id))}" title="${escapeText(book.title)}"></iframe>` : '';
-  const media = clip && clip.kind === 'image' ? `<img src="${escapeText(asset('media/clip/' + clip.id))}" alt="${escapeText(clip.title)}">` : '';
-  const video = clip && clip.kind === 'video' ? `<video controls src="${escapeText(asset('media/clip/' + clip.id))}"></video>` : '';
-  const audio = clip && clip.kind === 'audio' ? `<audio controls src="${escapeText(asset('media/clip/' + clip.id))}"></audio>` : '';
-  readerNode.innerHTML = `<button type="button" class="back" id="shelfBack">На полки</button><h2>${escapeText(title)}</h2>${about}${media}${video}${audio}`;
-  document.querySelector('#shelfBack').addEventListener('click', () => showShelf(data));
-}
-
-fetch(asset('shelf.json')).then(response => response.json()).then(data => {
-  showShelf(data);
-  const item = parseItem(startParam());
-  if (item) showItem(data, item);
-  shelfNode.addEventListener('click', event => {
-    const mover = event.target.closest('[data-scroll]');
-    if (mover) {
-      const track = shelfNode.querySelector(`[data-rail="${mover.dataset.scroll}"]`);
-      if (track) track.scrollBy({left: Number(mover.dataset.dir) * 220, behavior: 'smooth'});
-      return;
-    }
-    const card = event.target.closest('[data-kind]');
-    if (!card) return;
-    showItem(data, {kind: card.dataset.kind, id: card.dataset.id});
-  });
-}).catch(() => {
-  shelfNode.innerHTML = '<p class="empty-note">Полка не открылась. Запустите предпросмотр из программы ещё раз.</p>';
+shelfNode.addEventListener('click',event=>{
+ const mover=event.target.closest('[data-scroll]');
+ if(mover){const track=shelfNode.querySelector(`[data-rail="${mover.dataset.scroll}"]`);if(track){const reduce=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;track.scrollBy({left:Number(mover.dataset.dir)*Math.max(220,track.clientWidth*.7),behavior:reduce?'auto':'smooth'});}return;}
+ const card=event.target.closest('[data-kind]');if(card&&libraryData)showItem(libraryData,{kind:card.dataset.kind,id:card.dataset.id},true);
 });
+document.querySelector('#bookSearch')?.addEventListener('input',()=>{if(libraryData)showShelf(libraryData);});
+window.addEventListener('popstate',()=>{if(!libraryData)return;const item=parseItem(new URLSearchParams(location.search).get('item'));if(item)showItem(libraryData,item);else backToShelves(libraryData,false);});
+const motion=document.querySelector('#fireMotion');
+if(motion){let paused=false;try{paused=localStorage.getItem('ll-fire-paused')==='true';}catch{}const paint=()=>{document.body.classList.toggle('fire-paused',paused);motion.setAttribute('aria-pressed',String(paused));motion.textContent=paused?'Включить анимацию камина':'Остановить анимацию камина';};paint();motion.addEventListener('click',()=>{paused=!paused;try{localStorage.setItem('ll-fire-paused',String(paused));}catch{}paint();});}
+fetch(asset('shelf.json'),{cache:'no-store'}).then(response=>{if(!response.ok)throw Error('catalog');return response.json();}).then(data=>{
+ if(!data||!Array.isArray(data.books)||!Array.isArray(data.clips))throw Error('catalog');libraryData=data;showShelf(data);const item=parseItem(startParam());if(item)showItem(data,item);
+}).catch(()=>{shelfNode.innerHTML='<p class="empty-note">Не удалось открыть каталог.<small>Обновите страницу или попробуйте зайти в библиотеку чуть позже.</small></p>';const count=document.querySelector('#catalogCount');if(count)count.textContent='Каталог недоступен';});
