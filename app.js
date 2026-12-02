@@ -43,7 +43,7 @@ function frameIndex(id) {
 }
 
 function asset(path) {
-  const script = document.querySelector('script[src$="app.js"]');
+  const script = document.querySelector('script[src="app.js"]');
   return new URL(path, new URL('./', script ? script.src : location.href)).href;
 }
 
