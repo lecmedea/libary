@@ -45,6 +45,21 @@
       "cover": true,
       "pdf_url": "media/books/bdca9405b9f6a464e81a076ad7b23329b.pdf",
       "cover_url": "media/covers/bdca9405b9f6a464e81a076ad7b23329b.jpg"
+    },
+    {
+      "id": "b945b8e0f4bf64b40b4fa9e62f03bd6e6",
+      "title": "«Веном» №4 (Venom #4) • Marvel Comics, 2017",
+      "author": "",
+      "issue": "",
+      "description": "Мак Гарган снова надевает броню Скорпиона и вступает в схватку с Ли Прайсом. Для Гаргана это встреча с его бывшим симбиотом, а для Ли всё становится сложнее, когда в конфликт вмешивается Человек-паук.",
+      "shelf": "comics",
+      "year": "15 февраля 2017 года",
+      "authors": "",
+      "writers": "Майк Коста",
+      "artists": "Рисунок: Херардо Сандоваль / Цвет: Доно Санчес-Альмара",
+      "cover": true,
+      "pdf_url": "media/books/b945b8e0f4bf64b40b4fa9e62f03bd6e6.pdf",
+      "cover_url": "media/covers/b945b8e0f4bf64b40b4fa9e62f03bd6e6.jpg"
     }
   ],
   "clips": [],
@@ -57,7 +72,7 @@
       "name": "GTA 6",
       "url": "https://max.ru/channel_gta_7",
       "subscribers": 29,
-      "checked_at": 1796260776.3089821,
+      "checked_at": 1796261686.049592,
       "avatar": true,
       "avatar_url": "media/channels/nb98959f73c1d4707792987df81b45c00.webp"
     },
@@ -111,7 +126,7 @@
       "name": "Counter-Strike 2",
       "url": "https://max.ru/channel_counter_strike2",
       "subscribers": 25,
-      "checked_at": 1796260776.301752,
+      "checked_at": 1796261685.883457,
       "avatar": true,
       "avatar_url": "media/channels/n238b27cdfdf09cf2dfc2cae046a1ea25.webp"
     },
@@ -165,7 +180,7 @@
       "name": "ТОТ САМЫЙ ВИДЕОПОТОК ПРИКОЛОВ 🤪",
       "url": "https://max.ru/channel_satiraihumor",
       "subscribers": 15,
-      "checked_at": 1796260777.321701,
+      "checked_at": 1796261687.118082,
       "avatar": true,
       "avatar_url": "media/channels/nc4c510528ed10095055013463a32eefc.webp"
     },
@@ -174,7 +189,7 @@
       "name": "СВО | Новости с передовой❗️",
       "url": "https://max.ru/channel_cronic",
       "subscribers": 10,
-      "checked_at": 1796260777.332087,
+      "checked_at": 1796261686.993568,
       "avatar": true,
       "avatar_url": "media/channels/nd6cf44a22f1276567886e2a6012e3b36.webp"
     },
@@ -183,7 +198,7 @@
       "name": "ИНТЕРЕСНЫЕ ЗНАНИЯ 🎓",
       "url": "https://max.ru/channel_thevata",
       "subscribers": 9,
-      "checked_at": 1796260777.339701,
+      "checked_at": 1796261686.954745,
       "avatar": true,
       "avatar_url": "media/channels/n9a4378afc8743fa9a4c32c5ba029ca52.webp"
     },
@@ -192,7 +207,7 @@
       "name": "Нейросети",
       "url": "https://max.ru/channel_ai_llm",
       "subscribers": 9,
-      "checked_at": 1796260774.020211,
+      "checked_at": 1796261684.708752,
       "avatar": true,
       "avatar_url": "media/channels/n5f14278277522e024dd860f764563f65.webp"
     },
@@ -210,7 +225,7 @@
       "name": "РОБЛОКС НА СВЯЗИ",
       "url": "https://max.ru/channel_kanalth",
       "subscribers": 8,
-      "checked_at": 1796260778.377834,
+      "checked_at": 1796261688.0015721,
       "avatar": true,
       "avatar_url": "media/channels/n3b0d6af122ec90f21b5c029f28dfaae2.webp"
     },
@@ -228,7 +243,7 @@
       "name": "Бесплатные ИИ",
       "url": "https://max.ru/channel_ai_free",
       "subscribers": 7,
-      "checked_at": 1796260773.9248798,
+      "checked_at": 1796261684.6005309,
       "avatar": true,
       "avatar_url": "media/channels/n016b2f8ea009289068e68ee15d57557a.webp"
     },
@@ -255,7 +270,7 @@
       "name": "ПОСЛЕ КАТКТИ 🕹",
       "url": "https://max.ru/channel_kanaltw",
       "subscribers": 7,
-      "checked_at": 1796260778.369566,
+      "checked_at": 1796261688.038068,
       "avatar": true,
       "avatar_url": "media/channels/n46aaacfacfb28e5925903a164b523a81.webp"
     },
@@ -390,7 +405,7 @@
       "name": "ИИчница",
       "url": "https://max.ru/channel_iicnica",
       "subscribers": 3,
-      "checked_at": 1796260776.3297129,
+      "checked_at": 1796261685.863046,
       "avatar": true,
       "avatar_url": "media/channels/n4edd11e7a5c22a1e3eb620c7cd9ad163.webp"
     },
@@ -399,7 +414,7 @@
       "name": "Каталог Нейронок доступных без vpn и с vpn",
       "url": "https://max.ru/channel_ii_katalog",
       "subscribers": 3,
-      "checked_at": 1796260773.9814458,
+      "checked_at": 1796261684.6396532,
       "avatar": true,
       "avatar_url": "media/channels/nb467a89b24b45026fde619205adc6406.webp"
     },
@@ -486,5 +501,5 @@
     }
   ],
   "network_revision": "a77c32f9f0b8a53ef619cae881b144aac18d8a78ad4af30ada05902a9f4736db",
-  "revision": "70a3918a30463aab3c60820fc7d5aa4a0f5d271d60ccfc8c924bf4b34a73d36b"
+  "revision": "116b8c258388d86e6f4220ede74a06db0bad6b5f562473d0e1bf5b09070df2ba"
 }
