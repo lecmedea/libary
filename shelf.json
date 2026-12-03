@@ -2,19 +2,68 @@
   "schema": 2,
   "books": [
     {
-      "id": "b750ccd4865dc456db64afea2632ec392",
-      "title": "«Веном» №1 (Venom #1) • Marvel Comics, 2018",
+      "id": "bc13457751dff4bb2bb9c2abb7b271e0f",
+      "title": "",
       "author": "",
       "issue": "",
-      "description": "После распада Щ.И.Т.а под Нью-Йорком пробуждается древнее зло. Симбиот начинает выходить из-под контроля, а к Эдди Броку обращается ветеран Рекс Стрикленд. Эта встреча даёт Эдди первый повод усомниться в том, что он знает о прошлом своего симбиота...",
+      "description": "",
       "shelf": "comics",
-      "year": "9 мая 2018",
+      "year": "",
       "authors": "",
-      "writers": "Донни Кейтс",
-      "artists": "Рисунок: Райан Стегман / Тушь: Джей Пи Майер / Цвет: Фрэнк Мартин",
+      "writers": "",
+      "artists": "",
+      "release_at": 1796641200,
       "cover": true,
-      "pdf_url": "media/books/b750ccd4865dc456db64afea2632ec392.pdf",
-      "cover_url": "media/covers/b750ccd4865dc456db64afea2632ec392.jpg"
+      "sealed": true,
+      "cover_url": "media/covers/bc13457751dff4bb2bb9c2abb7b271e0f.jpg"
+    },
+    {
+      "id": "bad5b68c0ed7a45eea29968d5563bbf57",
+      "title": "",
+      "author": "",
+      "issue": "",
+      "description": "",
+      "shelf": "comics",
+      "year": "",
+      "authors": "",
+      "writers": "",
+      "artists": "",
+      "release_at": 1796554800,
+      "cover": true,
+      "sealed": true,
+      "cover_url": "media/covers/bad5b68c0ed7a45eea29968d5563bbf57.jpg"
+    },
+    {
+      "id": "b945b8e0f4bf64b40b4fa9e62f03bd6e6",
+      "title": "",
+      "author": "",
+      "issue": "",
+      "description": "",
+      "shelf": "comics",
+      "year": "",
+      "authors": "",
+      "writers": "",
+      "artists": "",
+      "release_at": 1796468400,
+      "cover": true,
+      "sealed": true,
+      "cover_url": "media/covers/b945b8e0f4bf64b40b4fa9e62f03bd6e6.jpg"
+    },
+    {
+      "id": "bdca9405b9f6a464e81a076ad7b23329b",
+      "title": "",
+      "author": "",
+      "issue": "",
+      "description": "",
+      "shelf": "comics",
+      "year": "",
+      "authors": "",
+      "writers": "",
+      "artists": "",
+      "release_at": 1796382000,
+      "cover": true,
+      "sealed": true,
+      "cover_url": "media/covers/bdca9405b9f6a464e81a076ad7b23329b.jpg"
     },
     {
       "id": "b49dcb21a0cbc426e83adb2be259309b4",
@@ -27,69 +76,28 @@
       "authors": "",
       "writers": "Донни Кейтс",
       "artists": "Рисунок: Райан Стегман / Тушь: Джей Пи Майер / Цвет: Фрэнк Мартин",
+      "release_at": 0,
       "cover": true,
+      "sealed": false,
       "pdf_url": "media/books/b49dcb21a0cbc426e83adb2be259309b4.pdf",
       "cover_url": "media/covers/b49dcb21a0cbc426e83adb2be259309b4.jpg"
     },
     {
-      "id": "bdca9405b9f6a464e81a076ad7b23329b",
-      "title": "«Веном» №3 (Venom #3) • Marvel Comics, 2017",
+      "id": "b750ccd4865dc456db64afea2632ec392",
+      "title": "«Веном» №1 (Venom #1) • Marvel Comics, 2018",
       "author": "",
       "issue": "",
-      "description": "ФБР выходит на Ли Прайса и узнаёт, что он новый носитель Венома. Когда в дело вмешивается поджигатель Файрбаг, симбиот пытается вырваться из-под контроля Ли. Но бросить носителя в беде оказывается не так просто.",
+      "description": "После распада Щ.И.Т.а под Нью-Йорком пробуждается древнее зло. Симбиот начинает выходить из-под контроля, а к Эдди Броку обращается ветеран Рекс Стрикленд. Эта встреча даёт Эдди первый повод усомниться в том, что он знает о прошлом своего симбиота...",
       "shelf": "comics",
-      "year": "18 января 2017 года",
+      "year": "9 мая 2018",
       "authors": "",
-      "writers": "Майк Коста",
-      "artists": "Рисунок: Херардо Сандоваль / Цвет: Доно Санчес-Альмара",
+      "writers": "Донни Кейтс",
+      "artists": "Рисунок: Райан Стегман / Тушь: Джей Пи Майер / Цвет: Фрэнк Мартин",
+      "release_at": 0,
       "cover": true,
-      "pdf_url": "media/books/bdca9405b9f6a464e81a076ad7b23329b.pdf",
-      "cover_url": "media/covers/bdca9405b9f6a464e81a076ad7b23329b.jpg"
-    },
-    {
-      "id": "b945b8e0f4bf64b40b4fa9e62f03bd6e6",
-      "title": "«Веном» №4 (Venom #4) • Marvel Comics, 2017",
-      "author": "",
-      "issue": "",
-      "description": "Мак Гарган снова надевает броню Скорпиона и вступает в схватку с Ли Прайсом. Для Гаргана это встреча с его бывшим симбиотом, а для Ли всё становится сложнее, когда в конфликт вмешивается Человек-паук.",
-      "shelf": "comics",
-      "year": "15 февраля 2017 года",
-      "authors": "",
-      "writers": "Майк Коста",
-      "artists": "Рисунок: Херардо Сандоваль / Цвет: Доно Санчес-Альмара",
-      "cover": true,
-      "pdf_url": "media/books/b945b8e0f4bf64b40b4fa9e62f03bd6e6.pdf",
-      "cover_url": "media/covers/b945b8e0f4bf64b40b4fa9e62f03bd6e6.jpg"
-    },
-    {
-      "id": "bad5b68c0ed7a45eea29968d5563bbf57",
-      "title": "«Веном» №5 (Venom #5) • Marvel Comics, 2017",
-      "author": "",
-      "issue": "",
-      "description": "Человек-паук вступает в бой с Веномом. Но под знакомой чёрной оболочкой теперь Ли Прайс, и сам симбиот не на его стороне. Пока Ли пытается удержать контроль, у Паука появляется шанс разлучить их.",
-      "shelf": "comics",
-      "year": "15 марта 2017 года",
-      "authors": "",
-      "writers": "Майк Коста",
-      "artists": "Рисунок: Херардо Сандоваль / Цвет: Доно Санчес-Альмара",
-      "cover": true,
-      "pdf_url": "media/books/bad5b68c0ed7a45eea29968d5563bbf57.pdf",
-      "cover_url": "media/covers/bad5b68c0ed7a45eea29968d5563bbf57.jpg"
-    },
-    {
-      "id": "bc13457751dff4bb2bb9c2abb7b271e0f",
-      "title": "«Веном» №6 (Venom #6) • Marvel Comics, 2017",
-      "author": "",
-      "issue": "",
-      "description": "Противостояние Ли Прайса и Человека-паука доходит до развязки. В историю возвращается Эдди Брок, и вопрос уже не только в том, кто победит в схватке, но и в том, с кем останется симбиот.",
-      "shelf": "comics",
-      "year": "19 апреля 2017 года",
-      "authors": "",
-      "writers": "Майк Коста",
-      "artists": "Рисунок: Херардо Сандоваль / Цвет: Доно Санчес-Альмара",
-      "cover": true,
-      "pdf_url": "media/books/bc13457751dff4bb2bb9c2abb7b271e0f.pdf",
-      "cover_url": "media/covers/bc13457751dff4bb2bb9c2abb7b271e0f.jpg"
+      "sealed": false,
+      "pdf_url": "media/books/b750ccd4865dc456db64afea2632ec392.pdf",
+      "cover_url": "media/covers/b750ccd4865dc456db64afea2632ec392.jpg"
     }
   ],
   "clips": [],
@@ -102,7 +110,7 @@
       "name": "GTA 6",
       "url": "https://max.ru/channel_gta_7",
       "subscribers": 29,
-      "checked_at": 1796261686.049592,
+      "checked_at": 1796270204.6665971,
       "avatar": true,
       "avatar_url": "media/channels/nb98959f73c1d4707792987df81b45c00.webp"
     },
@@ -111,7 +119,7 @@
       "name": "🎯 STANDOFF 2 | СТАНДОФФ 2 🔥",
       "url": "https://max.ru/channel_standoff_two",
       "subscribers": 29,
-      "checked_at": 1796262356.897523,
+      "checked_at": 1796270217.7530649,
       "avatar": true,
       "avatar_url": "media/channels/n7918217885f5ed8b71ff8c3d6987b4e1.webp"
     },
@@ -120,7 +128,7 @@
       "name": "🕷️ DAILY BUGLE: Человек-паук 🕸️",
       "url": "https://max.ru/channel_Kanalr",
       "subscribers": 29,
-      "checked_at": 1796262354.528098,
+      "checked_at": 1796270214.725704,
       "avatar": true,
       "avatar_url": "media/channels/ndb24aee31ae4a95928543417e51ec30b.webp"
     },
@@ -129,7 +137,7 @@
       "name": "MARVEL RIVALS: СОБИРАЕМ ПАТИ",
       "url": "https://max.ru/channel_Kanalel",
       "subscribers": 28,
-      "checked_at": 1796262348.29852,
+      "checked_at": 1796270210.0754728,
       "avatar": true,
       "avatar_url": "media/channels/n19f3ae76725f67eeec24edfb529761b3.webp"
     },
@@ -138,7 +146,7 @@
       "name": "Новости с Китай-Города",
       "url": "https://max.ru/channel_kanalf",
       "subscribers": 26,
-      "checked_at": 1796262354.818345,
+      "checked_at": 1796270215.729367,
       "avatar": true,
       "avatar_url": "media/channels/n284fc904178af9135860cc147287281e.webp"
     },
@@ -147,7 +155,7 @@
       "name": "🏙 СВАО МОСКВА | НОВОСТИ И СОБЫТИЯ 📍",
       "url": "https://max.ru/channel_svao_go",
       "subscribers": 26,
-      "checked_at": 1796262358.150444,
+      "checked_at": 1796270218.500967,
       "avatar": true,
       "avatar_url": "media/channels/n4072539d5ddbd113c161d821d9067597.webp"
     },
@@ -156,7 +164,7 @@
       "name": "Counter-Strike 2",
       "url": "https://max.ru/channel_counter_strike2",
       "subscribers": 25,
-      "checked_at": 1796261685.883457,
+      "checked_at": 1796270204.672513,
       "avatar": true,
       "avatar_url": "media/channels/n238b27cdfdf09cf2dfc2cae046a1ea25.webp"
     },
@@ -165,7 +173,7 @@
       "name": "MINECRAFT: НОВЫЙ ВЗГЛЯД",
       "url": "https://max.ru/channel_kanalfo",
       "subscribers": 25,
-      "checked_at": 1796262345.2190132,
+      "checked_at": 1796270206.744107,
       "avatar": true,
       "avatar_url": "media/channels/naab8da6df3dff6002068d8bbba7be21b.webp"
     },
@@ -174,7 +182,7 @@
       "name": "ААА, ЭТО ЖИЗА",
       "url": "https://max.ru/channel_kanalp",
       "subscribers": 25,
-      "checked_at": 1796262350.893874,
+      "checked_at": 1796270211.966547,
       "avatar": true,
       "avatar_url": "media/channels/nd7a4387b9f9450e0f96f6fbb18d6f325.webp"
     },
@@ -183,7 +191,7 @@
       "name": "FIFA: ГОЛ НА 90+",
       "url": "https://max.ru/channel_Kanal10",
       "subscribers": 24,
-      "checked_at": 1796262348.3004212,
+      "checked_at": 1796270208.921647,
       "avatar": true,
       "avatar_url": "media/channels/n14f72bd1e0e7907b615f35afde5d7405.webp"
     },
@@ -192,7 +200,7 @@
       "name": "ГЕНШИН: СКРЫТЫЙ КВЕСТ",
       "url": "https://max.ru/channel_Kanal9",
       "subscribers": 23,
-      "checked_at": 1796262346.54564,
+      "checked_at": 1796270209.002601,
       "avatar": true,
       "avatar_url": "media/channels/n79393b888af743e173ab32fc64e062b1.webp"
     },
@@ -201,7 +209,7 @@
       "name": "🥗 БЮДЖЕТНО И ВКУСНО",
       "url": "https://max.ru/channel_Kanalx",
       "subscribers": 21,
-      "checked_at": 1796262352.119566,
+      "checked_at": 1796270213.545367,
       "avatar": true,
       "avatar_url": "media/channels/n083923d0f1c4c65f593560ad972704f6.webp"
     },
@@ -210,7 +218,7 @@
       "name": "ТОТ САМЫЙ ВИДЕОПОТОК ПРИКОЛОВ 🤪",
       "url": "https://max.ru/channel_satiraihumor",
       "subscribers": 15,
-      "checked_at": 1796261687.118082,
+      "checked_at": 1796270205.655945,
       "avatar": true,
       "avatar_url": "media/channels/nc4c510528ed10095055013463a32eefc.webp"
     },
@@ -219,7 +227,7 @@
       "name": "СВО | Новости с передовой❗️",
       "url": "https://max.ru/channel_cronic",
       "subscribers": 10,
-      "checked_at": 1796261686.993568,
+      "checked_at": 1796270205.733187,
       "avatar": true,
       "avatar_url": "media/channels/nd6cf44a22f1276567886e2a6012e3b36.webp"
     },
@@ -228,7 +236,7 @@
       "name": "ИНТЕРЕСНЫЕ ЗНАНИЯ 🎓",
       "url": "https://max.ru/channel_thevata",
       "subscribers": 9,
-      "checked_at": 1796261686.954745,
+      "checked_at": 1796270205.736017,
       "avatar": true,
       "avatar_url": "media/channels/n9a4378afc8743fa9a4c32c5ba029ca52.webp"
     },
@@ -237,7 +245,7 @@
       "name": "Нейросети",
       "url": "https://max.ru/channel_ai_llm",
       "subscribers": 9,
-      "checked_at": 1796261684.708752,
+      "checked_at": 1796270146.357781,
       "avatar": true,
       "avatar_url": "media/channels/n5f14278277522e024dd860f764563f65.webp"
     },
@@ -246,7 +254,7 @@
       "name": "⚡ МАЙОР ГРОМ | ВСЕЛЕННАЯ",
       "url": "https://max.ru/channel_kanalq",
       "subscribers": 9,
-      "checked_at": 1796262355.757956,
+      "checked_at": 1796270216.2951329,
       "avatar": true,
       "avatar_url": "media/channels/nb3116d456bac326912309bf2e1cb2cb7.webp"
     },
@@ -255,7 +263,7 @@
       "name": "РОБЛОКС НА СВЯЗИ",
       "url": "https://max.ru/channel_kanalth",
       "subscribers": 8,
-      "checked_at": 1796261688.0015721,
+      "checked_at": 1796270206.667121,
       "avatar": true,
       "avatar_url": "media/channels/n3b0d6af122ec90f21b5c029f28dfaae2.webp"
     },
@@ -264,7 +272,7 @@
       "name": "🍕 ЖРАТЬ ЗА 10 МИНУТ",
       "url": "https://max.ru/channel_kanals",
       "subscribers": 8,
-      "checked_at": 1796262352.166782,
+      "checked_at": 1796270213.080499,
       "avatar": true,
       "avatar_url": "media/channels/ndfae4213c5c6db15099fe7ec33c6708b.webp"
     },
@@ -273,7 +281,7 @@
       "name": "Бесплатные ИИ",
       "url": "https://max.ru/channel_ai_free",
       "subscribers": 7,
-      "checked_at": 1796261684.6005309,
+      "checked_at": 1796270146.3233411,
       "avatar": true,
       "avatar_url": "media/channels/n016b2f8ea009289068e68ee15d57557a.webp"
     },
@@ -282,7 +290,7 @@
       "name": "ГЕЙМЕРСКИЙ РАДАР",
       "url": "https://max.ru/channel_Kanalg",
       "subscribers": 7,
-      "checked_at": 1796262349.653835,
+      "checked_at": 1796270210.980551,
       "avatar": true,
       "avatar_url": "media/channels/n6c16dad1d257f469e63a524fcf3639ff.webp"
     },
@@ -291,7 +299,7 @@
       "name": "НА ХАЙПЕ | GAMES",
       "url": "https://max.ru/channel_Kanalk",
       "subscribers": 7,
-      "checked_at": 1796262349.656385,
+      "checked_at": 1796270211.267673,
       "avatar": true,
       "avatar_url": "media/channels/n3ce2b334e21c676e50774a8f9f95f06e.webp"
     },
@@ -300,7 +308,7 @@
       "name": "ПОСЛЕ КАТКТИ 🕹",
       "url": "https://max.ru/channel_kanaltw",
       "subscribers": 7,
-      "checked_at": 1796261688.038068,
+      "checked_at": 1796270206.648254,
       "avatar": true,
       "avatar_url": "media/channels/n46aaacfacfb28e5925903a164b523a81.webp"
     },
@@ -309,7 +317,7 @@
       "name": "⚡ ЭДИТЫ БЕЗ ТОРМОЗОВ",
       "url": "https://max.ru/channel_kanalz",
       "subscribers": 7,
-      "checked_at": 1796262356.0559092,
+      "checked_at": 1796270216.9619,
       "avatar": true,
       "avatar_url": "media/channels/nf5b9492918524d3c01b4be019c843a47.webp"
     },
@@ -318,7 +326,7 @@
       "name": "🍳 КУХНЯ НА СКИЛЛЕ",
       "url": "https://max.ru/channel_Kanalv",
       "subscribers": 7,
-      "checked_at": 1796262353.48871,
+      "checked_at": 1796270214.189342,
       "avatar": true,
       "avatar_url": "media/channels/ncdf13b8c74f3fc6dabb5d0e33221befe.webp"
     },
@@ -327,7 +335,7 @@
       "name": "🎤 ТРЕШТОК АРЕНА",
       "url": "https://max.ru/channel_Kanall",
       "subscribers": 7,
-      "checked_at": 1796262353.4461372,
+      "checked_at": 1796270214.636288,
       "avatar": true,
       "avatar_url": "media/channels/ncede47ae0121a0d2faf597a4c413c2fa.webp"
     },
@@ -336,7 +344,7 @@
       "name": "🏙️ НЕДВИЖИМОСТЬ ЕКБ / ПОКУПКА / ПРОДАЖА / АРЕНДА / СДАТЬ / СНЯТЬ / ЕКАТЕРИНБУРГ И СВЕРДЛОВСКАЯ ОБЛАСТЬ 🏡",
       "url": "https://max.ru/channel_nedvizka_96",
       "subscribers": 7,
-      "checked_at": 1796262359.508064,
+      "checked_at": 1796270219.7078762,
       "avatar": true,
       "avatar_url": "media/channels/n550aada8f4b802610f95b0e3a11e0a4b.webp"
     },
@@ -345,7 +353,7 @@
       "name": "🐺 ОКТАГОННЫЙ ДВИЖ",
       "url": "https://max.ru/channel_kanaka",
       "subscribers": 7,
-      "checked_at": 1796262350.9465191,
+      "checked_at": 1796270212.427278,
       "avatar": true,
       "avatar_url": "media/channels/ne00f397655911955f54a24e9711011e5.webp"
     },
@@ -354,7 +362,7 @@
       "name": "💜 ДОРОГОЙ, ЗАЙДИ ПО ПУТИ НА WILDBERRIES 🛍",
       "url": "https://max.ru/channel_wildberries_1",
       "subscribers": 7,
-      "checked_at": 1796262356.891467,
+      "checked_at": 1796270217.2005382,
       "avatar": true,
       "avatar_url": "media/channels/n52cfb46494e8dc196851e49151a3264f.webp"
     },
@@ -363,7 +371,7 @@
       "name": "🔥 ПОП-ММА НА МАКСЕ",
       "url": "https://max.ru/channel_kanalu",
       "subscribers": 7,
-      "checked_at": 1796262354.586852,
+      "checked_at": 1796270215.2859871,
       "avatar": true,
       "avatar_url": "media/channels/nb4d5a1d21c87351e74743388081c87e4.webp"
     },
@@ -372,7 +380,7 @@
       "name": "🧶 ПЕТЛЯ ЗАЛЕТЕЛА",
       "url": "https://max.ru/channel_Kanald",
       "subscribers": 6,
-      "checked_at": 1796262353.402327,
+      "checked_at": 1796270213.594719,
       "avatar": true,
       "avatar_url": "media/channels/n53347aa82bddfb4acebbd01b777d1fef.webp"
     },
@@ -381,7 +389,7 @@
       "name": "БРАВЛ: УЛЬТА ГОТОВА",
       "url": "https://max.ru/channel_Kanalsi",
       "subscribers": 4,
-      "checked_at": 1796262345.121485,
+      "checked_at": 1796270207.577812,
       "avatar": true,
       "avatar_url": "media/channels/nfe5f27e5a5960ca2a68e699bed1c3bcc.webp"
     },
@@ -390,7 +398,7 @@
       "name": "ВАЛИК: ЭЙС НА РАУНД",
       "url": "https://max.ru/channel_Kanalse",
       "subscribers": 4,
-      "checked_at": 1796262346.386265,
+      "checked_at": 1796270207.812831,
       "avatar": true,
       "avatar_url": "media/channels/n4846a11453032b1e3fd496caf8bef82c.webp"
     },
@@ -399,7 +407,7 @@
       "name": "ФОРТНАЙТ: В БУШЕ",
       "url": "https://max.ru/channel_kanalfi",
       "subscribers": 4,
-      "checked_at": 1796262345.125234,
+      "checked_at": 1796270207.810116,
       "avatar": true,
       "avatar_url": "media/channels/n68415da3dd0fc96e683102421b2e0969.webp"
     },
@@ -408,7 +416,7 @@
       "name": "PUBG MOBILE: ЗОНА",
       "url": "https://max.ru/channel_Kanalei",
       "subscribers": 3,
-      "checked_at": 1796262346.389353,
+      "checked_at": 1796270208.768126,
       "avatar": true,
       "avatar_url": "media/channels/ndde121bdb4118c0c3e79f7e5a6b5cd4a.webp"
     },
@@ -417,7 +425,7 @@
       "name": "Rocket League: В ДЕВЯТКУ",
       "url": "https://max.ru/channel_Kanalte",
       "subscribers": 3,
-      "checked_at": 1796262348.2925282,
+      "checked_at": 1796270209.893589,
       "avatar": true,
       "avatar_url": "media/channels/n33371cf076058c472769b38286f058ad.webp"
     },
@@ -426,7 +434,7 @@
       "name": "БРЕЙНРОТ NEWS",
       "url": "https://max.ru/channel_Kanalt",
       "subscribers": 3,
-      "checked_at": 1796262349.5648918,
+      "checked_at": 1796270210.1837828,
       "avatar": true,
       "avatar_url": "media/channels/n1e8fbe24a4a09542c290c78dedf44cfa.webp"
     },
@@ -435,7 +443,7 @@
       "name": "ИИчница",
       "url": "https://max.ru/channel_iicnica",
       "subscribers": 3,
-      "checked_at": 1796261685.863046,
+      "checked_at": 1796270204.5795572,
       "avatar": true,
       "avatar_url": "media/channels/n4edd11e7a5c22a1e3eb620c7cd9ad163.webp"
     },
@@ -444,7 +452,7 @@
       "name": "Каталог Нейронок доступных без vpn и с vpn",
       "url": "https://max.ru/channel_ii_katalog",
       "subscribers": 3,
-      "checked_at": 1796261684.6396532,
+      "checked_at": 1796270146.348694,
       "avatar": true,
       "avatar_url": "media/channels/nb467a89b24b45026fde619205adc6406.webp"
     },
@@ -453,7 +461,7 @@
       "name": "КРИНЖ-КОНТРОЛЬ",
       "url": "https://max.ru/channel_kanalw",
       "subscribers": 3,
-      "checked_at": 1796262350.853396,
+      "checked_at": 1796270211.3214421,
       "avatar": true,
       "avatar_url": "media/channels/nc833dd7fad0d8bc2ccde51b9a0bc7e62.webp"
     },
@@ -462,7 +470,7 @@
       "name": "⛩️ АНИМЕ НА МАКСИМАЛКАХ",
       "url": "https://max.ru/channel_kanaln",
       "subscribers": 3,
-      "checked_at": 1796262355.634039,
+      "checked_at": 1796270215.854895,
       "avatar": true,
       "avatar_url": "media/channels/nfe19b9e4ce1914033f5fca0046b07928.webp"
     },
@@ -471,7 +479,7 @@
       "name": "🎥 ЗАКУЛИСЬЕ ФАЙТА",
       "url": "https://max.ru/channel_kanale",
       "subscribers": 3,
-      "checked_at": 1796262352.16322,
+      "checked_at": 1796270212.411048,
       "avatar": true,
       "avatar_url": "media/channels/n4228ffa2846d4b685ba7db72025eb9af.webp"
     },
@@ -480,7 +488,7 @@
       "name": "🏙️ НЕДВИЖИМОСТЬ МСК / ПОКУПКА / ПРОДАЖА / АРЕНДА / СДАТЬ / СНЯТЬ / МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ 🏡",
       "url": "https://max.ru/channel_kvartirka_renta",
       "subscribers": 3,
-      "checked_at": 1796262358.6589282,
+      "checked_at": 1796270219.47715,
       "avatar": true,
       "avatar_url": "media/channels/nd6b9cbc627283537fb3e1e34eab59518.webp"
     },
@@ -489,7 +497,7 @@
       "name": "🐂 БЫКИ И МЕДВЕДИ | БИРЖА",
       "url": "https://max.ru/channel_kottedjik96",
       "subscribers": 3,
-      "checked_at": 1796262360.421464,
+      "checked_at": 1796270220.87688,
       "avatar": true,
       "avatar_url": "media/channels/nc61642d79086de6534f0fedfc379f5c0.webp"
     },
@@ -498,7 +506,7 @@
       "name": "💸 ЛЬГОТЫ И ПОСОБИЯ (Полезный канал)",
       "url": "https://max.ru/channel_moydom96",
       "subscribers": 3,
-      "checked_at": 1796262359.615041,
+      "checked_at": 1796270219.957223,
       "avatar": true,
       "avatar_url": "media/channels/nb3940b5820bf57a5369e38e5b8e7dda8.webp"
     },
@@ -507,7 +515,7 @@
       "name": "💼 ПРО БИЗНЕС | ПРО ДЕНЬГИ | ПРО РОСТ | ПРО МОТИВАЦИЮ 💼",
       "url": "https://max.ru/channel_stroy96",
       "subscribers": 3,
-      "checked_at": 1796262361.911416,
+      "checked_at": 1796270221.068467,
       "avatar": true,
       "avatar_url": "media/channels/n236b3ff0136697403c76b91466487300.webp"
     },
@@ -516,7 +524,7 @@
       "name": "🔥 OZON • WILDBERRIES • ЯНДЕКС МАРКЕТ | СКИДКИ 🛒",
       "url": "https://max.ru/channel_ozon_wildberries_yandex",
       "subscribers": 3,
-      "checked_at": 1796262358.2398431,
+      "checked_at": 1796270218.812726,
       "avatar": true,
       "avatar_url": "media/channels/nf0051397cc84b4de5c6f0b57bc9a080d.webp"
     },
@@ -525,11 +533,12 @@
       "name": "🛍 OZON | СЕКРЕТЫ И СКИДКИ 🔥",
       "url": "https://max.ru/channel_ozon_go",
       "subscribers": 3,
-      "checked_at": 1796262357.312623,
+      "checked_at": 1796270218.417374,
       "avatar": true,
       "avatar_url": "media/channels/n382a54db8d6963de2fc2452ebd200773.webp"
     }
   ],
   "network_revision": "a77c32f9f0b8a53ef619cae881b144aac18d8a78ad4af30ada05902a9f4736db",
-  "revision": "a0ae0535ebf9afb603ee7b04a3dcccf5c9130185bcc4f09a30c813b5f984b2df"
+  "next_release_at": 1796382000,
+  "revision": "8d994797a6632c59ea628f0aafa7b980336a84dac5524fe1269cbe27c5f799b8"
 }

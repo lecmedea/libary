@@ -1,14 +1,22 @@
 {
   "schema": 1,
-  "revision": "a0ae0535ebf9afb603ee7b04a3dcccf5c9130185bcc4f09a30c813b5f984b2df",
+  "revision": "8d994797a6632c59ea628f0aafa7b980336a84dac5524fe1269cbe27c5f799b8",
   "files": {
-    "media/books/b750ccd4865dc456db64afea2632ec392.pdf": {
-      "sha": "32a3703adec3f050347ffb874e95584cce248beb",
-      "size": 11071758
+    "media/covers/bc13457751dff4bb2bb9c2abb7b271e0f.jpg": {
+      "sha": "69bdecb0098e90ef578ac8dcb1f09d67a8a73839",
+      "size": 234940
     },
-    "media/covers/b750ccd4865dc456db64afea2632ec392.jpg": {
-      "sha": "482677d0a8ee8e2ac20ed09e773280f2cfa8fabe",
-      "size": 131335
+    "media/covers/bad5b68c0ed7a45eea29968d5563bbf57.jpg": {
+      "sha": "4f86e6160b546968d4f05a593d3b11a7c5e24b74",
+      "size": 304462
+    },
+    "media/covers/b945b8e0f4bf64b40b4fa9e62f03bd6e6.jpg": {
+      "sha": "d7bdde35fd820f1e3b442a4a9188a01752827fa4",
+      "size": 249968
+    },
+    "media/covers/bdca9405b9f6a464e81a076ad7b23329b.jpg": {
+      "sha": "ff862b5619ef19e200e25a5d267bdeee44f0e3fe",
+      "size": 274927
     },
     "media/books/b49dcb21a0cbc426e83adb2be259309b4.pdf": {
       "sha": "dd9f506ddd811fe533a691c4fd204f41ed70dd23",
@@ -18,37 +26,13 @@
       "sha": "58d606190ec51d5f5c4416b00dfec28b7cbba37f",
       "size": 140542
     },
-    "media/books/bdca9405b9f6a464e81a076ad7b23329b.pdf": {
-      "sha": "2cff219da18b6cd611c5860326183ced334b7800",
-      "size": 9929070
+    "media/books/b750ccd4865dc456db64afea2632ec392.pdf": {
+      "sha": "32a3703adec3f050347ffb874e95584cce248beb",
+      "size": 11071758
     },
-    "media/covers/bdca9405b9f6a464e81a076ad7b23329b.jpg": {
-      "sha": "ff862b5619ef19e200e25a5d267bdeee44f0e3fe",
-      "size": 274927
-    },
-    "media/books/b945b8e0f4bf64b40b4fa9e62f03bd6e6.pdf": {
-      "sha": "4de6be1c2e3e12a5c9b31aecfead62dee4ee4169",
-      "size": 12785863
-    },
-    "media/covers/b945b8e0f4bf64b40b4fa9e62f03bd6e6.jpg": {
-      "sha": "d7bdde35fd820f1e3b442a4a9188a01752827fa4",
-      "size": 249968
-    },
-    "media/books/bad5b68c0ed7a45eea29968d5563bbf57.pdf": {
-      "sha": "26eb3536218ff8c522a56660dabb62d00e18787c",
-      "size": 15797904
-    },
-    "media/covers/bad5b68c0ed7a45eea29968d5563bbf57.jpg": {
-      "sha": "4f86e6160b546968d4f05a593d3b11a7c5e24b74",
-      "size": 304462
-    },
-    "media/books/bc13457751dff4bb2bb9c2abb7b271e0f.pdf": {
-      "sha": "1d736bd065e53136143db3c7fe9feb7b3dfbb5ab",
-      "size": 15271919
-    },
-    "media/covers/bc13457751dff4bb2bb9c2abb7b271e0f.jpg": {
-      "sha": "69bdecb0098e90ef578ac8dcb1f09d67a8a73839",
-      "size": 234940
+    "media/covers/b750ccd4865dc456db64afea2632ec392.jpg": {
+      "sha": "482677d0a8ee8e2ac20ed09e773280f2cfa8fabe",
+      "size": 131335
     },
     "media/channels/nb98959f73c1d4707792987df81b45c00.webp": {
       "sha": "38e7ca026d14e2cf6e55cd297e7f24f6b193f780",
