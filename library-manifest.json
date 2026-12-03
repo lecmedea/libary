@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "a2d7f6633e4ca41bcc63054b2b21511850e07c3d588491c5402f08b4b2065835",
+  "revision": "f91df94945ad42541d446ae25922568a195a27262a36bc8e184c56820c9e8402",
   "files": {
     "media/books/b750ccd4865dc456db64afea2632ec392.pdf": {
       "sha": "32a3703adec3f050347ffb874e95584cce248beb",
@@ -194,6 +194,14 @@
       "sha": "d17ba6c96614842da5a7ebb0fb24feee9dce9eb5",
       "size": 551629
     },
+    "media/books/b2688f7e47b944e4bb9fc10e3f09a3333.pdf": {
+      "sha": "f65d299ef032c291d46faa9e832e64c4c6253e4e",
+      "size": 2678276
+    },
+    "media/covers/b2688f7e47b944e4bb9fc10e3f09a3333.jpg": {
+      "sha": "148c3ef6ec88461a6bf384e08c9f4fb78173ead1",
+      "size": 998505
+    },
     "media/books/b843c1a5fb6974a10885dfe3bc072dbe7.pdf": {
       "sha": "80bd42e8ed621b9a0e1ead7a994e408edf56e46d",
       "size": 2352027
@@ -233,14 +241,6 @@
     "media/covers/b40bf5ab0eb964b85ac6b76b8a918df01.jpg": {
       "sha": "97ef03a4f4f974cca65b4b8acea59448ee2204f2",
       "size": 515022
-    },
-    "media/books/b2688f7e47b944e4bb9fc10e3f09a3333.pdf": {
-      "sha": "f65d299ef032c291d46faa9e832e64c4c6253e4e",
-      "size": 2678276
-    },
-    "media/covers/b2688f7e47b944e4bb9fc10e3f09a3333.jpg": {
-      "sha": "148c3ef6ec88461a6bf384e08c9f4fb78173ead1",
-      "size": 998505
     },
     "media/books/b99db41fa71ca4317b6f2849bee4b45f9.pdf": {
       "sha": "9f0394b123cf01998ded8519cc938b3cfa091049",

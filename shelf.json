@@ -440,6 +440,23 @@
       "cover_url": "media/covers/b84641ba7ec974c6d8f349139bad21337.jpg"
     },
     {
+      "id": "b2688f7e47b944e4bb9fc10e3f09a3333",
+      "title": "Финансист",
+      "author": "Теодор Драйзер",
+      "issue": "",
+      "description": "Первая часть «Трилогии желания». Молодой Фрэнк Каупервуд строит карьеру в Филадельфии, осваивая банковское дело и биржевые операции. Финансовый кризис испытывает его расчётливость, амбиции и отношения с людьми. Год первой публикации романа: 1912. Год данного электронного издания в PDF не указан.",
+      "shelf": "fiction",
+      "year": "1912 (оригинал)",
+      "authors": "Теодор Драйзер",
+      "writers": "",
+      "artists": "",
+      "release_at": 0.0,
+      "cover": true,
+      "sealed": false,
+      "pdf_url": "media/books/b2688f7e47b944e4bb9fc10e3f09a3333.pdf",
+      "cover_url": "media/covers/b2688f7e47b944e4bb9fc10e3f09a3333.jpg"
+    },
+    {
       "id": "b843c1a5fb6974a10885dfe3bc072dbe7",
       "title": "Титан",
       "author": "Теодор Драйзер",
@@ -523,23 +540,6 @@
       "sealed": false,
       "pdf_url": "media/books/b40bf5ab0eb964b85ac6b76b8a918df01.pdf",
       "cover_url": "media/covers/b40bf5ab0eb964b85ac6b76b8a918df01.jpg"
-    },
-    {
-      "id": "b2688f7e47b944e4bb9fc10e3f09a3333",
-      "title": "Финансист",
-      "author": "Теодор Драйзер",
-      "issue": "",
-      "description": "Первая часть «Трилогии желания». Молодой Фрэнк Каупервуд строит карьеру в Филадельфии, осваивая банковское дело и биржевые операции. Финансовый кризис испытывает его расчётливость, амбиции и отношения с людьми. Год первой публикации романа: 1912. Год данного электронного издания в PDF не указан.",
-      "shelf": "fiction",
-      "year": "1912 (оригинал)",
-      "authors": "Теодор Драйзер",
-      "writers": "",
-      "artists": "",
-      "release_at": 0.0,
-      "cover": true,
-      "sealed": false,
-      "pdf_url": "media/books/b2688f7e47b944e4bb9fc10e3f09a3333.pdf",
-      "cover_url": "media/covers/b2688f7e47b944e4bb9fc10e3f09a3333.jpg"
     },
     {
       "id": "b99db41fa71ca4317b6f2849bee4b45f9",
@@ -999,5 +999,5 @@
   ],
   "network_revision": "df188ac062cd921683d1240ce0ddbd6611a3cc0d2f9c41378f19a708dc684442",
   "next_release_at": 1796382000.0,
-  "revision": "a2d7f6633e4ca41bcc63054b2b21511850e07c3d588491c5402f08b4b2065835"
+  "revision": "f91df94945ad42541d446ae25922568a195a27262a36bc8e184c56820c9e8402"
 }
