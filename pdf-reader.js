@@ -3,8 +3,9 @@
  const base=new URL('./',document.currentScript.src);let modulePromise=null,dispose=null;
  window.LLpdfDispose=()=>{if(dispose){dispose();dispose=null;}};
  window.LLpdfMount=async(root,url)=>{
-  window.LLpdfDispose();let stopped=false,documentTask=null,pdf=null,task=null,page=1,zoom=1;
-  dispose=()=>{stopped=true;if(task)task.cancel();if(documentTask)documentTask.destroy().catch(()=>{});};
+  window.LLpdfDispose();let stopped=false,documentTask=null,pdf=null,task=null,page=1,zoom=1,resizeTimer=null;
+  const onResize=()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(!stopped)render(page);},150);};window.addEventListener('resize',onResize);window.addEventListener('ll-reader-resize',onResize);
+  dispose=()=>{stopped=true;clearTimeout(resizeTimer);window.removeEventListener('resize',onResize);window.removeEventListener('ll-reader-resize',onResize);if(task)task.cancel();if(documentTask)documentTask.destroy().catch(()=>{});};
   root.innerHTML='<div class="pdf-controls"><button type="button" data-pdf-prev aria-label="Предыдущая страница">←</button><label>Страница <input data-pdf-page type="number" min="1" value="1" aria-label="Страница PDF"></label><span data-pdf-total></span><button type="button" data-pdf-go>Перейти</button><button type="button" data-pdf-next aria-label="Следующая страница">→</button></div><p class="pdf-status" role="status">Открываю PDF…</p><div class="pdf-zoom"><button type="button" data-zoom-out aria-label="Уменьшить">−</button><output data-zoom-value>100%</output><button type="button" data-zoom-in aria-label="Увеличить">+</button></div><div class="pdf-paper"><canvas aria-label="Страница PDF"></canvas></div>';
   const canvas=root.querySelector('canvas'),status=root.querySelector('.pdf-status'),prev=root.querySelector('[data-pdf-prev]'),next=root.querySelector('[data-pdf-next]'),input=root.querySelector('[data-pdf-page]'),total=root.querySelector('[data-pdf-total]'),go=root.querySelector('[data-pdf-go]');
   let busy=false;const controls=()=>{prev.disabled=busy||page<=1;next.disabled=busy||!pdf||page>=pdf.numPages;input.disabled=busy||!pdf;go.disabled=busy||!pdf;};controls();

@@ -1,22 +1,14 @@
 {
   "schema": 1,
-  "revision": "261f8e3dbe3544c64c4e963de1912c237a7765ad4bfbb08e0ca2bbf8b3c46e67",
+  "revision": "3947e87726584c38947fca4f7bc7ed1cb15bf76c465e85a151d8d2a435e71b5b",
   "files": {
-    "media/covers/bc13457751dff4bb2bb9c2abb7b271e0f.jpg": {
-      "sha": "69bdecb0098e90ef578ac8dcb1f09d67a8a73839",
-      "size": 234940
+    "media/books/b750ccd4865dc456db64afea2632ec392.pdf": {
+      "sha": "32a3703adec3f050347ffb874e95584cce248beb",
+      "size": 11071758
     },
-    "media/covers/bad5b68c0ed7a45eea29968d5563bbf57.jpg": {
-      "sha": "4f86e6160b546968d4f05a593d3b11a7c5e24b74",
-      "size": 304462
-    },
-    "media/covers/b945b8e0f4bf64b40b4fa9e62f03bd6e6.jpg": {
-      "sha": "d7bdde35fd820f1e3b442a4a9188a01752827fa4",
-      "size": 249968
-    },
-    "media/covers/bdca9405b9f6a464e81a076ad7b23329b.jpg": {
-      "sha": "ff862b5619ef19e200e25a5d267bdeee44f0e3fe",
-      "size": 274927
+    "media/covers/b750ccd4865dc456db64afea2632ec392.jpg": {
+      "sha": "482677d0a8ee8e2ac20ed09e773280f2cfa8fabe",
+      "size": 131335
     },
     "media/books/b49dcb21a0cbc426e83adb2be259309b4.pdf": {
       "sha": "dd9f506ddd811fe533a691c4fd204f41ed70dd23",
@@ -26,13 +18,21 @@
       "sha": "58d606190ec51d5f5c4416b00dfec28b7cbba37f",
       "size": 140542
     },
-    "media/books/b750ccd4865dc456db64afea2632ec392.pdf": {
-      "sha": "32a3703adec3f050347ffb874e95584cce248beb",
-      "size": 11071758
+    "media/covers/bdca9405b9f6a464e81a076ad7b23329b.jpg": {
+      "sha": "ff862b5619ef19e200e25a5d267bdeee44f0e3fe",
+      "size": 274927
     },
-    "media/covers/b750ccd4865dc456db64afea2632ec392.jpg": {
-      "sha": "482677d0a8ee8e2ac20ed09e773280f2cfa8fabe",
-      "size": 131335
+    "media/covers/b945b8e0f4bf64b40b4fa9e62f03bd6e6.jpg": {
+      "sha": "d7bdde35fd820f1e3b442a4a9188a01752827fa4",
+      "size": 249968
+    },
+    "media/covers/bad5b68c0ed7a45eea29968d5563bbf57.jpg": {
+      "sha": "4f86e6160b546968d4f05a593d3b11a7c5e24b74",
+      "size": 304462
+    },
+    "media/covers/bc13457751dff4bb2bb9c2abb7b271e0f.jpg": {
+      "sha": "69bdecb0098e90ef578ac8dcb1f09d67a8a73839",
+      "size": 234940
     },
     "media/channels/nb98959f73c1d4707792987df81b45c00.webp": {
       "sha": "38e7ca026d14e2cf6e55cd297e7f24f6b193f780",

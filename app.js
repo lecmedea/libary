@@ -1,6 +1,6 @@
 'use strict';
 const shelfNode=document.querySelector('#shelf'),readerNode=document.querySelector('#reader');
-const SHELVES=[['comics','Комиксы'],['fiction','Художественная литература'],['work','Рабочая литература'],['manga','Манга'],['ai','Научные, пользовательские и рекомендательные материалы по ИИ'],['hiphop','Всё о хип-хопе'],['mix','Энциклопедия: всё подряд']];
+const SHELVES=[['comics','Комиксы'],['recipes','Рецепты'],['fiction','Художественная литература'],['work','Рабочая литература'],['manga','Манга'],['ai','Научные, пользовательские и рекомендательные материалы по ИИ'],['hiphop','Всё о хип-хопе'],['mix','Энциклопедия: всё подряд']];
 let libraryData=null;
 // ll-static-media-v1: public media paths coexist with the local preview server.
 function mediaUrl(value,fallback){return asset(typeof value==='string'&&/^media\/(books|covers|clips|channels)\/[bcn][0-9a-f]{32}\.(pdf|jpg|jpeg|png|webp|gif|mp4|mov|webm|mp3|m4a|wav|ogg)$/.test(value)?value:fallback);}
@@ -10,7 +10,7 @@ function parseItem(value){const match=String(value||'').match(/^(book|image|vide
 function frameIndex(id){return Array.from(String(id||'')).reduce((sum,c)=>sum+c.charCodeAt(0),0)%4;}
 function asset(path){const script=document.querySelector('script[src^="app.js"]');return new URL(path,new URL('./',script?script.src:location.href)).href;}
 function coverFace(book){return book.cover?`<img src="${escapeText(mediaUrl(book.cover_url,'media/cover/'+book.id))}" alt="Обложка: ${escapeText(book.title)}" loading="lazy">`:`<span class="cover-placeholder">${escapeText(book.title)}</span>`;}
-function setReading(value){window.LLpdfDispose?.();readerNode.classList.remove('pdf-expanded');document.body.classList.toggle('reading',value);const hearth=document.querySelector('#hearth');if(hearth)hearth.hidden=value;}
+function setReading(value){window.LLpdfDispose?.();readerNode.classList.remove('pdf-expanded');document.body.classList.remove('comic-fullscreen');if(document.fullscreenElement){document.exitFullscreen?.().catch(()=>{});}document.body.classList.toggle('reading',value);const hearth=document.querySelector('#hearth');if(hearth)hearth.hidden=value;}
 function showShelf(data){
  document.title='lecmedea.libary';
  setReading(false);readerNode.hidden=true;readerNode.innerHTML='';shelfNode.hidden=false;
@@ -41,7 +41,13 @@ function showItem(data,item,push=false){
  readerNode.innerHTML=`<button type="button" class="back" id="shelfBack">← На все полки</button>${content}`;
  document.querySelector('#shelfBack').addEventListener('click',()=>backToShelves(data));
  if(book&&window.LLpdfMount)window.LLpdfMount(document.querySelector('#pdfDocument'),mediaUrl(book.pdf_url,'media/book/'+book.id));
- const expand=document.querySelector('#pdfExpand');if(expand)expand.addEventListener('click',()=>{const active=readerNode.classList.toggle('pdf-expanded');expand.setAttribute('aria-pressed',String(active));expand.textContent=active?'Вернуть к описанию':'Читать комикс';});
+ const expand=document.querySelector('#pdfExpand');if(expand)expand.addEventListener('click',()=>{
+  const active=readerNode.classList.toggle('pdf-expanded');expand.setAttribute('aria-pressed',String(active));expand.textContent=active?'Закрыть полный экран':'Читать комикс';
+  document.body.classList.toggle('comic-fullscreen',active);
+  if(active){try{const request=readerNode.requestFullscreen||readerNode.webkitRequestFullscreen;if(request)Promise.resolve(request.call(readerNode)).catch(()=>{});}catch{}}
+  else if(document.fullscreenElement||document.webkitFullscreenElement){try{Promise.resolve((document.exitFullscreen||document.webkitExitFullscreen).call(document)).catch(()=>{});}catch{}}
+  window.dispatchEvent?.(new Event('ll-reader-resize'));
+ });
  readerNode.scrollIntoView({behavior:'auto',block:'start'});document.title=title+' — lecmedea.libary';
 }
 shelfNode.addEventListener('click',event=>{
@@ -60,7 +66,9 @@ fetch(asset('shelf.json')+'?t='+Date.now(),{cache:'no-store'}).then(response=>{i
 
 function channelShelf(channels){
  const rows=channels.filter(row=>typeof row.url==='string'&&/^https:\/\/max\.ru\/[A-Za-z0-9_-]+\/?$/.test(row.url)).slice().sort((a,b)=>{const an=Number.isInteger(a.subscribers)&&a.subscribers>=0,bn=Number.isInteger(b.subscribers)&&b.subscribers>=0;return Number(bn)-Number(an)||(bn?b.subscribers-a.subscribers:0)||String(a.name).localeCompare(String(b.name),'ru');});
- return `<section class="rail shelf-channels" id="shelf-channels" aria-label="Наши каналы"><header class="rail-head"><div class="rail-title"><span class="shelf-number">8</span><div><h2>Наши каналы</h2></div></div><div class="rail-nav"><button type="button" data-scroll="channels" data-dir="-1" aria-label="Наши каналы: листать влево">←</button><button type="button" data-scroll="channels" data-dir="1" aria-label="Наши каналы: листать вправо">→</button></div></header><div class="track channel-track" data-rail="channels">${rows.map(row=>`<a class="channel-card" href="${escapeText(row.url)}" target="_blank" rel="noopener noreferrer" aria-label="Открыть канал: ${escapeText(row.name)}"><span class="channel-avatar">${row.avatar||row.avatar_url?`<img src="${escapeText(mediaUrl(row.avatar_url,'media/channel/'+row.id))}" alt="Аватар канала ${escapeText(row.name)}" loading="lazy">`:`<span>${escapeText(Array.from(row.name||'?').slice(0,2).join(''))}</span>`}</span><strong>${escapeText(row.name)}</strong><small>${Number.isInteger(row.subscribers)&&row.subscribers>=0?row.subscribers.toLocaleString('ru-RU')+' подписчиков':''}</small></a>`).join('')||'<p class="empty-note">Сетка появится после синхронизации.</p>'}</div></section>`;
+ return `<section class="rail shelf-channels" id="shelf-channels" aria-label="Наши каналы"><header class="rail-head"><div class="rail-title"><span class="shelf-number">9</span><div><h2>Наши каналы</h2></div></div><div class="rail-nav"><button type="button" data-scroll="channels" data-dir="-1" aria-label="Наши каналы: листать влево">←</button><button type="button" data-scroll="channels" data-dir="1" aria-label="Наши каналы: листать вправо">→</button></div></header><div class="track channel-track" data-rail="channels">${rows.map(row=>`<a class="channel-card" href="${escapeText(row.url)}" target="_blank" rel="noopener noreferrer" aria-label="Открыть канал: ${escapeText(row.name)}"><span class="channel-avatar">${row.avatar||row.avatar_url?`<img src="${escapeText(mediaUrl(row.avatar_url,'media/channel/'+row.id))}" alt="Аватар канала ${escapeText(row.name)}" loading="lazy">`:`<span>${escapeText(Array.from(row.name||'?').slice(0,2).join(''))}</span>`}</span><strong>${escapeText(row.name)}</strong><small>${Number.isInteger(row.subscribers)&&row.subscribers>=0?row.subscribers.toLocaleString('ru-RU')+' подписчиков':''}</small></a>`).join('')||'<p class="empty-note">Сетка появится после синхронизации.</p>'}</div></section>`;
 }
 
 function releaseLabel(value){return new Date(Number(value)*1000).toLocaleString('ru-RU',{timeZone:'Europe/Moscow',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});}
+
+window.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&readerNode.classList.contains('pdf-expanded')){readerNode.classList.remove('pdf-expanded');document.body.classList.remove('comic-fullscreen');const button=document.querySelector('#pdfExpand');if(button){button.textContent='Читать комикс';button.setAttribute('aria-pressed','false');}}});
