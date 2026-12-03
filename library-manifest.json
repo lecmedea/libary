@@ -1,15 +1,7 @@
 {
   "schema": 1,
-  "revision": "b670e2d8f0d4fdb8a721e4c5a9d09e11eb8528050ddfa73383a61cbd8b7dbee3",
+  "revision": "d705d08a1c503f38a57995ba48e19bc35ad7f80c536c5ed171a24801821765b3",
   "files": {
-    "media/books/b49dcb21a0cbc426e83adb2be259309b4.pdf": {
-      "sha": "dd9f506ddd811fe533a691c4fd204f41ed70dd23",
-      "size": 21771437
-    },
-    "media/covers/b49dcb21a0cbc426e83adb2be259309b4.jpg": {
-      "sha": "58d606190ec51d5f5c4416b00dfec28b7cbba37f",
-      "size": 140542
-    },
     "media/books/b750ccd4865dc456db64afea2632ec392.pdf": {
       "sha": "32a3703adec3f050347ffb874e95584cce248beb",
       "size": 11071758
@@ -17,6 +9,14 @@
     "media/covers/b750ccd4865dc456db64afea2632ec392.jpg": {
       "sha": "482677d0a8ee8e2ac20ed09e773280f2cfa8fabe",
       "size": 131335
+    },
+    "media/books/b49dcb21a0cbc426e83adb2be259309b4.pdf": {
+      "sha": "dd9f506ddd811fe533a691c4fd204f41ed70dd23",
+      "size": 21771437
+    },
+    "media/covers/b49dcb21a0cbc426e83adb2be259309b4.jpg": {
+      "sha": "58d606190ec51d5f5c4416b00dfec28b7cbba37f",
+      "size": 140542
     },
     "media/channels/nb98959f73c1d4707792987df81b45c00.webp": {
       "sha": "38e7ca026d14e2cf6e55cd297e7f24f6b193f780",
@@ -34,6 +34,10 @@
       "sha": "f7c981f5de6c7eabcdfd893a67201e5a6e77e66a",
       "size": 350544
     },
+    "media/channels/n284fc904178af9135860cc147287281e.webp": {
+      "sha": "ae1fafdef3017d4ea97dea4145f6b349a9961e49",
+      "size": 509882
+    },
     "media/channels/n4072539d5ddbd113c161d821d9067597.webp": {
       "sha": "2e3ed592a70c502e600618e93e3492ec603f5387",
       "size": 478714
@@ -49,10 +53,6 @@
     "media/channels/nd7a4387b9f9450e0f96f6fbb18d6f325.webp": {
       "sha": "cf1d4f354898d23cb8bdd1b38cfc46a445a09fbe",
       "size": 393404
-    },
-    "media/channels/n284fc904178af9135860cc147287281e.webp": {
-      "sha": "ae1fafdef3017d4ea97dea4145f6b349a9961e49",
-      "size": 509882
     },
     "media/channels/n14f72bd1e0e7907b615f35afde5d7405.webp": {
       "sha": "f868a6d146b4a78ff7cf50502a7348e887baeddb",

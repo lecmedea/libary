@@ -2,21 +2,6 @@
   "schema": 2,
   "books": [
     {
-      "id": "b49dcb21a0cbc426e83adb2be259309b4",
-      "title": "«Веном» №2 (Venom #2) • Marvel Comics, 2018",
-      "author": "",
-      "issue": "",
-      "description": "Выпуск: второй номер серии 2018 года, №167 по сквозной нумерации Marvel. Арка «Рекс», часть 2.\nДата выхода оригинала: 13 июня 2018 года.\n\nДревнее чудовище, которого когда-то боялись и люди, и симбиоты, пробуждается. Оно способно влиять на симбиота Венома, и Эдди Брок рискует потерять связь с ним в тот самый момент, когда больше всего в нём нуждается.",
-      "shelf": "comics",
-      "year": "13 июня 2018",
-      "authors": "",
-      "writers": "Донни Кейтс",
-      "artists": "Рисунок: Райан Стегман / Тушь: Джей Пи Майер / Цвет: Фрэнк Мартин",
-      "cover": true,
-      "pdf_url": "media/books/b49dcb21a0cbc426e83adb2be259309b4.pdf",
-      "cover_url": "media/covers/b49dcb21a0cbc426e83adb2be259309b4.jpg"
-    },
-    {
       "id": "b750ccd4865dc456db64afea2632ec392",
       "title": "«Веном» №1 (Venom #1) • Marvel Comics, 2018",
       "author": "",
@@ -30,6 +15,21 @@
       "cover": true,
       "pdf_url": "media/books/b750ccd4865dc456db64afea2632ec392.pdf",
       "cover_url": "media/covers/b750ccd4865dc456db64afea2632ec392.jpg"
+    },
+    {
+      "id": "b49dcb21a0cbc426e83adb2be259309b4",
+      "title": "«Веном» №2 (Venom #2) • Marvel Comics, 2018",
+      "author": "",
+      "issue": "",
+      "description": "Выпуск: второй номер серии 2018 года, №167 по сквозной нумерации Marvel. Арка «Рекс», часть 2.\nДата выхода оригинала: 13 июня 2018 года.\n\nДревнее чудовище, которого когда-то боялись и люди, и симбиоты, пробуждается. Оно способно влиять на симбиота Венома, и Эдди Брок рискует потерять связь с ним в тот самый момент, когда больше всего в нём нуждается.",
+      "shelf": "comics",
+      "year": "13 июня 2018",
+      "authors": "",
+      "writers": "Донни Кейтс",
+      "artists": "Рисунок: Райан Стегман / Тушь: Джей Пи Майер / Цвет: Фрэнк Мартин",
+      "cover": true,
+      "pdf_url": "media/books/b49dcb21a0cbc426e83adb2be259309b4.pdf",
+      "cover_url": "media/covers/b49dcb21a0cbc426e83adb2be259309b4.jpg"
     }
   ],
   "clips": [],
@@ -51,7 +51,7 @@
       "name": "🎯 STANDOFF 2 | СТАНДОФФ 2 🔥",
       "url": "https://max.ru/channel_standoff_two",
       "subscribers": 29,
-      "checked_at": 1796258592.650298,
+      "checked_at": 1796259523.155104,
       "avatar": true,
       "avatar_url": "media/channels/n7918217885f5ed8b71ff8c3d6987b4e1.webp"
     },
@@ -60,7 +60,7 @@
       "name": "🕷️ DAILY BUGLE: Человек-паук 🕸️",
       "url": "https://max.ru/channel_Kanalr",
       "subscribers": 29,
-      "checked_at": 1796258590.154469,
+      "checked_at": 1796259520.8453581,
       "avatar": true,
       "avatar_url": "media/channels/ndb24aee31ae4a95928543417e51ec30b.webp"
     },
@@ -69,16 +69,25 @@
       "name": "MARVEL RIVALS: СОБИРАЕМ ПАТИ",
       "url": "https://max.ru/channel_Kanalel",
       "subscribers": 28,
-      "checked_at": 1796258584.093536,
+      "checked_at": 1796259515.158047,
       "avatar": true,
       "avatar_url": "media/channels/n19f3ae76725f67eeec24edfb529761b3.webp"
+    },
+    {
+      "id": "n284fc904178af9135860cc147287281e",
+      "name": "Новости с Китай-Города",
+      "url": "https://max.ru/channel_kanalf",
+      "subscribers": 26,
+      "checked_at": 1796259521.0826151,
+      "avatar": true,
+      "avatar_url": "media/channels/n284fc904178af9135860cc147287281e.webp"
     },
     {
       "id": "n4072539d5ddbd113c161d821d9067597",
       "name": "🏙 СВАО МОСКВА | НОВОСТИ И СОБЫТИЯ 📍",
       "url": "https://max.ru/channel_svao_go",
       "subscribers": 26,
-      "checked_at": 1796258593.483232,
+      "checked_at": 1796259524.222081,
       "avatar": true,
       "avatar_url": "media/channels/n4072539d5ddbd113c161d821d9067597.webp"
     },
@@ -96,7 +105,7 @@
       "name": "MINECRAFT: НОВЫЙ ВЗГЛЯД",
       "url": "https://max.ru/channel_kanalfo",
       "subscribers": 25,
-      "checked_at": 1796258580.818506,
+      "checked_at": 1796259512.860088,
       "avatar": true,
       "avatar_url": "media/channels/naab8da6df3dff6002068d8bbba7be21b.webp"
     },
@@ -105,25 +114,16 @@
       "name": "ААА, ЭТО ЖИЗА",
       "url": "https://max.ru/channel_kanalp",
       "subscribers": 25,
-      "checked_at": 1796258586.007304,
+      "checked_at": 1796259517.5586848,
       "avatar": true,
       "avatar_url": "media/channels/nd7a4387b9f9450e0f96f6fbb18d6f325.webp"
-    },
-    {
-      "id": "n284fc904178af9135860cc147287281e",
-      "name": "Новости с Китай-Города",
-      "url": "https://max.ru/channel_kanalf",
-      "subscribers": 25,
-      "checked_at": 1796258591.143038,
-      "avatar": true,
-      "avatar_url": "media/channels/n284fc904178af9135860cc147287281e.webp"
     },
     {
       "id": "n14f72bd1e0e7907b615f35afde5d7405",
       "name": "FIFA: ГОЛ НА 90+",
       "url": "https://max.ru/channel_Kanal10",
       "subscribers": 24,
-      "checked_at": 1796258583.5179899,
+      "checked_at": 1796259514.936896,
       "avatar": true,
       "avatar_url": "media/channels/n14f72bd1e0e7907b615f35afde5d7405.webp"
     },
@@ -132,7 +132,7 @@
       "name": "ГЕНШИН: СКРЫТЫЙ КВЕСТ",
       "url": "https://max.ru/channel_Kanal9",
       "subscribers": 23,
-      "checked_at": 1796258582.382456,
+      "checked_at": 1796259514.0350358,
       "avatar": true,
       "avatar_url": "media/channels/n79393b888af743e173ab32fc64e062b1.webp"
     },
@@ -141,7 +141,7 @@
       "name": "🥗 БЮДЖЕТНО И ВКУСНО",
       "url": "https://max.ru/channel_Kanalx",
       "subscribers": 21,
-      "checked_at": 1796258588.370199,
+      "checked_at": 1796259518.77196,
       "avatar": true,
       "avatar_url": "media/channels/n083923d0f1c4c65f593560ad972704f6.webp"
     },
@@ -186,7 +186,7 @@
       "name": "⚡ МАЙОР ГРОМ | ВСЕЛЕННАЯ",
       "url": "https://max.ru/channel_kanalq",
       "subscribers": 9,
-      "checked_at": 1796258591.544051,
+      "checked_at": 1796259522.112997,
       "avatar": true,
       "avatar_url": "media/channels/nb3116d456bac326912309bf2e1cb2cb7.webp"
     },
@@ -204,7 +204,7 @@
       "name": "🍕 ЖРАТЬ ЗА 10 МИНУТ",
       "url": "https://max.ru/channel_kanals",
       "subscribers": 8,
-      "checked_at": 1796258587.416547,
+      "checked_at": 1796259518.678293,
       "avatar": true,
       "avatar_url": "media/channels/ndfae4213c5c6db15099fe7ec33c6708b.webp"
     },
@@ -222,7 +222,7 @@
       "name": "ГЕЙМЕРСКИЙ РАДАР",
       "url": "https://max.ru/channel_Kanalg",
       "subscribers": 7,
-      "checked_at": 1796258584.81488,
+      "checked_at": 1796259516.50773,
       "avatar": true,
       "avatar_url": "media/channels/n6c16dad1d257f469e63a524fcf3639ff.webp"
     },
@@ -231,7 +231,7 @@
       "name": "НА ХАЙПЕ | GAMES",
       "url": "https://max.ru/channel_Kanalk",
       "subscribers": 7,
-      "checked_at": 1796258585.430357,
+      "checked_at": 1796259516.594511,
       "avatar": true,
       "avatar_url": "media/channels/n3ce2b334e21c676e50774a8f9f95f06e.webp"
     },
@@ -249,7 +249,7 @@
       "name": "⚡ ЭДИТЫ БЕЗ ТОРМОЗОВ",
       "url": "https://max.ru/channel_kanalz",
       "subscribers": 7,
-      "checked_at": 1796258592.358138,
+      "checked_at": 1796259522.302231,
       "avatar": true,
       "avatar_url": "media/channels/nf5b9492918524d3c01b4be019c843a47.webp"
     },
@@ -258,7 +258,7 @@
       "name": "🍳 КУХНЯ НА СКИЛЛЕ",
       "url": "https://max.ru/channel_Kanalv",
       "subscribers": 7,
-      "checked_at": 1796258589.104588,
+      "checked_at": 1796259519.858598,
       "avatar": true,
       "avatar_url": "media/channels/ncdf13b8c74f3fc6dabb5d0e33221befe.webp"
     },
@@ -267,7 +267,7 @@
       "name": "🎤 ТРЕШТОК АРЕНА",
       "url": "https://max.ru/channel_Kanall",
       "subscribers": 7,
-      "checked_at": 1796258589.8152902,
+      "checked_at": 1796259519.9374,
       "avatar": true,
       "avatar_url": "media/channels/ncede47ae0121a0d2faf597a4c413c2fa.webp"
     },
@@ -276,7 +276,7 @@
       "name": "🏙️ НЕДВИЖИМОСТЬ ЕКБ / ПОКУПКА / ПРОДАЖА / АРЕНДА / СДАТЬ / СНЯТЬ / ЕКАТЕРИНБУРГ И СВЕРДЛОВСКАЯ ОБЛАСТЬ 🏡",
       "url": "https://max.ru/channel_nedvizka_96",
       "subscribers": 7,
-      "checked_at": 1796258596.728914,
+      "checked_at": 1796259525.460143,
       "avatar": true,
       "avatar_url": "media/channels/n550aada8f4b802610f95b0e3a11e0a4b.webp"
     },
@@ -285,7 +285,7 @@
       "name": "🐺 ОКТАГОННЫЙ ДВИЖ",
       "url": "https://max.ru/channel_kanaka",
       "subscribers": 7,
-      "checked_at": 1796258586.713077,
+      "checked_at": 1796259517.698684,
       "avatar": true,
       "avatar_url": "media/channels/ne00f397655911955f54a24e9711011e5.webp"
     },
@@ -294,7 +294,7 @@
       "name": "💜 ДОРОГОЙ, ЗАЙДИ ПО ПУТИ НА WILDBERRIES 🛍",
       "url": "https://max.ru/channel_wildberries_1",
       "subscribers": 7,
-      "checked_at": 1796258592.4571478,
+      "checked_at": 1796259523.218998,
       "avatar": true,
       "avatar_url": "media/channels/n52cfb46494e8dc196851e49151a3264f.webp"
     },
@@ -303,7 +303,7 @@
       "name": "🔥 ПОП-ММА НА МАКСЕ",
       "url": "https://max.ru/channel_kanalu",
       "subscribers": 7,
-      "checked_at": 1796258590.331767,
+      "checked_at": 1796259520.97781,
       "avatar": true,
       "avatar_url": "media/channels/nb4d5a1d21c87351e74743388081c87e4.webp"
     },
@@ -312,7 +312,7 @@
       "name": "🧶 ПЕТЛЯ ЗАЛЕТЕЛА",
       "url": "https://max.ru/channel_Kanald",
       "subscribers": 6,
-      "checked_at": 1796258588.816628,
+      "checked_at": 1796259519.73859,
       "avatar": true,
       "avatar_url": "media/channels/n53347aa82bddfb4acebbd01b777d1fef.webp"
     },
@@ -321,7 +321,7 @@
       "name": "БРАВЛ: УЛЬТА ГОТОВА",
       "url": "https://max.ru/channel_Kanalsi",
       "subscribers": 4,
-      "checked_at": 1796258580.7154791,
+      "checked_at": 1796259512.756146,
       "avatar": true,
       "avatar_url": "media/channels/nfe5f27e5a5960ca2a68e699bed1c3bcc.webp"
     },
@@ -330,7 +330,7 @@
       "name": "ВАЛИК: ЭЙС НА РАУНД",
       "url": "https://max.ru/channel_Kanalse",
       "subscribers": 4,
-      "checked_at": 1796258582.065911,
+      "checked_at": 1796259513.888577,
       "avatar": true,
       "avatar_url": "media/channels/n4846a11453032b1e3fd496caf8bef82c.webp"
     },
@@ -339,7 +339,7 @@
       "name": "ФОРТНАЙТ: В БУШЕ",
       "url": "https://max.ru/channel_kanalfi",
       "subscribers": 4,
-      "checked_at": 1796258580.913291,
+      "checked_at": 1796259512.8410308,
       "avatar": true,
       "avatar_url": "media/channels/n68415da3dd0fc96e683102421b2e0969.webp"
     },
@@ -348,7 +348,7 @@
       "name": "PUBG MOBILE: ЗОНА",
       "url": "https://max.ru/channel_Kanalei",
       "subscribers": 3,
-      "checked_at": 1796258582.916779,
+      "checked_at": 1796259513.8921878,
       "avatar": true,
       "avatar_url": "media/channels/ndde121bdb4118c0c3e79f7e5a6b5cd4a.webp"
     },
@@ -357,7 +357,7 @@
       "name": "Rocket League: В ДЕВЯТКУ",
       "url": "https://max.ru/channel_Kanalte",
       "subscribers": 3,
-      "checked_at": 1796258583.711783,
+      "checked_at": 1796259515.0806751,
       "avatar": true,
       "avatar_url": "media/channels/n33371cf076058c472769b38286f058ad.webp"
     },
@@ -366,7 +366,7 @@
       "name": "БРЕЙНРОТ NEWS",
       "url": "https://max.ru/channel_Kanalt",
       "subscribers": 3,
-      "checked_at": 1796258584.77489,
+      "checked_at": 1796259515.993043,
       "avatar": true,
       "avatar_url": "media/channels/n1e8fbe24a4a09542c290c78dedf44cfa.webp"
     },
@@ -393,7 +393,7 @@
       "name": "КРИНЖ-КОНТРОЛЬ",
       "url": "https://max.ru/channel_kanalw",
       "subscribers": 3,
-      "checked_at": 1796258586.150722,
+      "checked_at": 1796259517.070914,
       "avatar": true,
       "avatar_url": "media/channels/nc833dd7fad0d8bc2ccde51b9a0bc7e62.webp"
     },
@@ -402,7 +402,7 @@
       "name": "⛩️ АНИМЕ НА МАКСИМАЛКАХ",
       "url": "https://max.ru/channel_kanaln",
       "subscribers": 3,
-      "checked_at": 1796258591.2416608,
+      "checked_at": 1796259521.9475899,
       "avatar": true,
       "avatar_url": "media/channels/nfe19b9e4ce1914033f5fca0046b07928.webp"
     },
@@ -411,7 +411,7 @@
       "name": "🎥 ЗАКУЛИСЬЕ ФАЙТА",
       "url": "https://max.ru/channel_kanale",
       "subscribers": 3,
-      "checked_at": 1796258587.239198,
+      "checked_at": 1796259518.856647,
       "avatar": true,
       "avatar_url": "media/channels/n4228ffa2846d4b685ba7db72025eb9af.webp"
     },
@@ -420,7 +420,7 @@
       "name": "🏙️ НЕДВИЖИМОСТЬ МСК / ПОКУПКА / ПРОДАЖА / АРЕНДА / СДАТЬ / СНЯТЬ / МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ 🏡",
       "url": "https://max.ru/channel_kvartirka_renta",
       "subscribers": 3,
-      "checked_at": 1796258594.598519,
+      "checked_at": 1796259524.588015,
       "avatar": true,
       "avatar_url": "media/channels/nd6b9cbc627283537fb3e1e34eab59518.webp"
     },
@@ -429,7 +429,7 @@
       "name": "🐂 БЫКИ И МЕДВЕДИ | БИРЖА",
       "url": "https://max.ru/channel_kottedjik96",
       "subscribers": 3,
-      "checked_at": 1796258597.8876328,
+      "checked_at": 1796259525.619607,
       "avatar": true,
       "avatar_url": "media/channels/nc61642d79086de6534f0fedfc379f5c0.webp"
     },
@@ -438,7 +438,7 @@
       "name": "💸 ЛЬГОТЫ И ПОСОБИЯ (Полезный канал)",
       "url": "https://max.ru/channel_moydom96",
       "subscribers": 3,
-      "checked_at": 1796258597.0767272,
+      "checked_at": 1796259525.477994,
       "avatar": true,
       "avatar_url": "media/channels/nb3940b5820bf57a5369e38e5b8e7dda8.webp"
     },
@@ -447,7 +447,7 @@
       "name": "💼 ПРО БИЗНЕС | ПРО ДЕНЬГИ | ПРО РОСТ | ПРО МОТИВАЦИЮ 💼",
       "url": "https://max.ru/channel_stroy96",
       "subscribers": 3,
-      "checked_at": 1796258597.9835148,
+      "checked_at": 1796259526.5203211,
       "avatar": true,
       "avatar_url": "media/channels/n236b3ff0136697403c76b91466487300.webp"
     },
@@ -456,7 +456,7 @@
       "name": "🔥 OZON • WILDBERRIES • ЯНДЕКС МАРКЕТ | СКИДКИ 🛒",
       "url": "https://max.ru/channel_ozon_wildberries_yandex",
       "subscribers": 3,
-      "checked_at": 1796258593.782057,
+      "checked_at": 1796259524.339788,
       "avatar": true,
       "avatar_url": "media/channels/nf0051397cc84b4de5c6f0b57bc9a080d.webp"
     },
@@ -465,11 +465,11 @@
       "name": "🛍 OZON | СЕКРЕТЫ И СКИДКИ 🔥",
       "url": "https://max.ru/channel_ozon_go",
       "subscribers": 3,
-      "checked_at": 1796258593.6455848,
+      "checked_at": 1796259523.5212622,
       "avatar": true,
       "avatar_url": "media/channels/n382a54db8d6963de2fc2452ebd200773.webp"
     }
   ],
-  "network_revision": "8695fd518a38d0b7da247eb436c7d872e5a214b33fe3022bd5ce78cf2239a004",
-  "revision": "b670e2d8f0d4fdb8a721e4c5a9d09e11eb8528050ddfa73383a61cbd8b7dbee3"
+  "network_revision": "a77c32f9f0b8a53ef619cae881b144aac18d8a78ad4af30ada05902a9f4736db",
+  "revision": "d705d08a1c503f38a57995ba48e19bc35ad7f80c536c5ed171a24801821765b3"
 }
