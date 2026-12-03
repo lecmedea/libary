@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "3068553f57e526775252428e672eab908a02ed7260bf3e44f1cc7577b8fd864f",
+  "revision": "073053a5d47cf69fc36d66846c179c7471b2dcd095de0a0f4b4db375e08f9503",
   "files": {
     "media/books/b750ccd4865dc456db64afea2632ec392.pdf": {
       "sha": "32a3703adec3f050347ffb874e95584cce248beb",
@@ -33,6 +33,158 @@
     "media/covers/bc13457751dff4bb2bb9c2abb7b271e0f.jpg": {
       "sha": "69bdecb0098e90ef578ac8dcb1f09d67a8a73839",
       "size": 234940
+    },
+    "media/books/b5a468ef0c98d414d81f1ab5290004437.pdf": {
+      "sha": "c6642557283264d2f9df381110762f571fb7e7e8",
+      "size": 2367897
+    },
+    "media/covers/b5a468ef0c98d414d81f1ab5290004437.jpg": {
+      "sha": "16a7ebadc44b291fd76f72a5f14a88547345236c",
+      "size": 755069
+    },
+    "media/books/b3ad88643f470467089de62186063bcca.pdf": {
+      "sha": "3fe282e539e28950a18b800fa34dc0f5f159e933",
+      "size": 2265368
+    },
+    "media/covers/b3ad88643f470467089de62186063bcca.jpg": {
+      "sha": "bef4df15a2bc550e69d209450f49d2ce1596736a",
+      "size": 543043
+    },
+    "media/books/b88b230ff58d4444f95966d408a5f4c3b.pdf": {
+      "sha": "0165481de8a9aa512f2bb3daa75b74c18c35181a",
+      "size": 24704033
+    },
+    "media/covers/b88b230ff58d4444f95966d408a5f4c3b.jpg": {
+      "sha": "cc458ab3535e596fd2a2556fc74cc111a15f12a3",
+      "size": 466611
+    },
+    "media/books/b4423701bc1d84f7f82490921600597c8.pdf": {
+      "sha": "7814917f6f81d54b62b8d40b317af33ae2e6140a",
+      "size": 7297196
+    },
+    "media/covers/b4423701bc1d84f7f82490921600597c8.jpg": {
+      "sha": "d68495cb86d724dfd336e741598429a3306f925b",
+      "size": 200833
+    },
+    "media/books/bdbe0ba67d8964fce9cd9cf6da8187592.pdf": {
+      "sha": "e22af09caa317daf52f2f0aac042a4b76439c732",
+      "size": 2935195
+    },
+    "media/covers/bdbe0ba67d8964fce9cd9cf6da8187592.jpg": {
+      "sha": "4c9ad8474df69ac5fc14504bd8c8091bd83cefd4",
+      "size": 178079
+    },
+    "media/books/b160197ea309f43b4a81489f7a88bdec4.pdf": {
+      "sha": "31c6b96e848a9030fa319aa24580443151edd6c5",
+      "size": 1773779
+    },
+    "media/covers/b160197ea309f43b4a81489f7a88bdec4.jpg": {
+      "sha": "c160a663722cdcababe4f37c4515e7afdc003b74",
+      "size": 446067
+    },
+    "media/books/beb25364d422343778447f0b96d6b45af.pdf": {
+      "sha": "cef61f9987a73d822573909c420c1489ef22cdb4",
+      "size": 6494149
+    },
+    "media/covers/beb25364d422343778447f0b96d6b45af.jpg": {
+      "sha": "b29422be4dc5d8eabdd0ff53d21d95b4fc1845ae",
+      "size": 330282
+    },
+    "media/books/ba2349e5b8e894efbbcfc51ba6bc02517.pdf": {
+      "sha": "4b141bc5725caca214622a7cddd128b93ad96ead",
+      "size": 8059275
+    },
+    "media/covers/ba2349e5b8e894efbbcfc51ba6bc02517.jpg": {
+      "sha": "91e3912cb1ef7213ca3169bbcb2de8c225e6a8f4",
+      "size": 170518
+    },
+    "media/books/b0b273c9ff9e7406f9916c4e67ee14b0d.pdf": {
+      "sha": "fe7beffc19cab6bf279a4dc3dee524e634cf5c03",
+      "size": 53867768
+    },
+    "media/covers/b0b273c9ff9e7406f9916c4e67ee14b0d.jpg": {
+      "sha": "c6fb66684d768472e3b43ced69e48c60569513c1",
+      "size": 375718
+    },
+    "media/books/bc39f302752014969a729f92a72621e99.pdf": {
+      "sha": "119909710617e2b834918d4c910577392c806516",
+      "size": 8860823
+    },
+    "media/covers/bc39f302752014969a729f92a72621e99.jpg": {
+      "sha": "946f6149f1181db16c5a44cde8b25e91f087fb57",
+      "size": 622855
+    },
+    "media/books/b0b57d6416c2c4a8aa64b413104da5380.pdf": {
+      "sha": "c02bffa0883245ffb3ae2301740a065aff26b7a3",
+      "size": 20466442
+    },
+    "media/covers/b0b57d6416c2c4a8aa64b413104da5380.jpg": {
+      "sha": "c3aec3f3378ff704b50059bd1a72d9b635353b8e",
+      "size": 583111
+    },
+    "media/books/b101a71e5b1214315a4bd2e52a0e05879.pdf": {
+      "sha": "e5d49fb051f3dc44b38beb6d11b3ae439225a660",
+      "size": 26333682
+    },
+    "media/covers/b101a71e5b1214315a4bd2e52a0e05879.jpg": {
+      "sha": "9d7ce5a6f60ec5af94d9b566dc7b2b7a9070140b",
+      "size": 296219
+    },
+    "media/books/b6ccae9912e444847a10ac2e8a4c5b1e4.pdf": {
+      "sha": "edf5589b711e250158ded0afe9b2b49210a50cc0",
+      "size": 1891288
+    },
+    "media/covers/b6ccae9912e444847a10ac2e8a4c5b1e4.jpg": {
+      "sha": "543e6d043b2b5a2177098751c81587929840d288",
+      "size": 199301
+    },
+    "media/books/ba0d562e8229c428eb297a449d9ffc178.pdf": {
+      "sha": "169520a7a6135b1a31a70007c3b22bca46826fc3",
+      "size": 12066743
+    },
+    "media/covers/ba0d562e8229c428eb297a449d9ffc178.jpg": {
+      "sha": "ed35ead63a098c73451d98a692323119cae5c088",
+      "size": 489489
+    },
+    "media/books/b437b94908a96411a96bcfe81e7906e09.pdf": {
+      "sha": "8da12469327fa72af785ec9eb85fb8dfc1abe74f",
+      "size": 28130520
+    },
+    "media/covers/b437b94908a96411a96bcfe81e7906e09.jpg": {
+      "sha": "f8a46736e3307688c455e640e5ab8ea202072d40",
+      "size": 572405
+    },
+    "media/books/bb9d505f4c7a64d8ea884db9386e6deba.pdf": {
+      "sha": "f227c9a265ddbdc69d482bfffa3b1eab7a15ff86",
+      "size": 79862381
+    },
+    "media/covers/bb9d505f4c7a64d8ea884db9386e6deba.jpg": {
+      "sha": "5f996ceefa764fe4b4618f0024c0edba1b6048dc",
+      "size": 334469
+    },
+    "media/books/babf7c948eaa84d34bdd33239cc345337.pdf": {
+      "sha": "ce94fd9effe6b87e07170d183944331cfea636ef",
+      "size": 443430
+    },
+    "media/covers/babf7c948eaa84d34bdd33239cc345337.jpg": {
+      "sha": "40f0c548b88f2cba2276185ba7936c4f305ca14e",
+      "size": 153701
+    },
+    "media/books/b915562eb38c544f0812001e6b54f098b.pdf": {
+      "sha": "7de02999d9f63b4dd725677254cff53092fab05e",
+      "size": 34056516
+    },
+    "media/covers/b915562eb38c544f0812001e6b54f098b.jpg": {
+      "sha": "fe53b5d501fba20d182d3678ad942997c58a962f",
+      "size": 657828
+    },
+    "media/books/b8ba578cd6aa7464593b5526f026e1906.pdf": {
+      "sha": "8ffb64f8aea5cb12a41f6379e667e65ee517fd1c",
+      "size": 12484673
+    },
+    "media/covers/b8ba578cd6aa7464593b5526f026e1906.jpg": {
+      "sha": "2252506c25292994dfea9a138fb0548ae7b3a49c",
+      "size": 557421
     },
     "media/channels/nb98959f73c1d4707792987df81b45c00.webp": {
       "sha": "38e7ca026d14e2cf6e55cd297e7f24f6b193f780",
