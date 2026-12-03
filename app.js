@@ -52,8 +52,9 @@ function showItem(data,item,push=false){
   expanded(true);note.hidden=true;
   if(document.fullscreenElement||document.webkitFullscreenElement)return;
   const request=readerNode.requestFullscreen||readerNode.webkitRequestFullscreen;
-  const fallback=()=>{note.hidden=false;note.textContent='Этот клиент не разрешает полный экран устройства. Откройте материал в браузере и нажмите ⛶.';};
+  const fallback=()=>{if(!readerNode.classList.contains('pdf-expanded'))return;note.hidden=false;note.textContent='Этот клиент не разрешает полный экран устройства. Откройте материал в браузере и нажмите ⛶.';};
   if(!request){fallback();return;}
+  setTimeout(()=>{if(!document.fullscreenElement&&!document.webkitFullscreenElement)fallback();},1000);
   try{Promise.resolve(request.call(readerNode)).catch(fallback);}catch{fallback();}
  };
  if(expand)expand.addEventListener('click',()=>{
@@ -85,4 +86,4 @@ function channelShelf(channels){
 
 function releaseLabel(value){return new Date(Number(value)*1000).toLocaleString('ru-RU',{timeZone:'Europe/Moscow',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});}
 
-window.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&readerNode.classList.contains('pdf-expanded')){readerNode.classList.remove('pdf-expanded');document.body.classList.remove('comic-fullscreen');const button=document.querySelector('#pdfExpand');if(button){button.textContent='Читать комикс';button.setAttribute('aria-pressed','false');}}});
+function syncReaderFullscreen(){if(!document.fullscreenElement&&!document.webkitFullscreenElement&&readerNode.classList.contains('pdf-expanded')){readerNode.classList.remove('pdf-expanded');document.body.classList.remove('comic-fullscreen');const button=document.querySelector('#pdfExpand');if(button){button.textContent='Читать комикс';button.setAttribute('aria-pressed','false');}}}window.addEventListener('fullscreenchange',syncReaderFullscreen);window.addEventListener('webkitfullscreenchange',syncReaderFullscreen);

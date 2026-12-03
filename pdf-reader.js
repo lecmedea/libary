@@ -71,6 +71,8 @@
      task = sheet.render({canvasContext:canvas.getContext('2d'),viewport,background:'#fff'});
      await task.promise; if(stopped) break;
      page = request.page;
+     const external=root.closest?.('#reader')?.querySelector('.external-reader');
+     if(external){const target=new URL(external.href);target.searchParams.set('page',String(page));external.href=target.href;}
      if (request.reset) { paper.scrollTop=0; paper.scrollLeft=0; }
      canvas.setAttribute('aria-label','Страница '+page+' из '+pdf.numPages);
      // Editing a new page number must not be overwritten by a render finishing in the background.
@@ -120,7 +122,7 @@
    pdfjs.GlobalWorkerOptions.workerSrc=new URL('assets/pdfjs/pdf.worker.min.mjs',base).href;
    documentTask=pdfjs.getDocument({url,standardFontDataUrl:new URL('assets/pdfjs/standard_fonts/',base).href,wasmUrl:new URL('assets/pdfjs/wasm/',base).href,isEvalSupported:false,enableXfa:false});
    pdf=await documentTask.promise;if(stopped)return;
-   total.textContent='/ '+pdf.numPages;controls();await render(1,true);
+   total.textContent='/ '+pdf.numPages;controls();const initial=new URLSearchParams(window.location?.search||'').get('page')||'1';await render(/^\d+$/.test(initial)?Number(initial):1,true);
   }catch(error){if(!stopped)status.textContent='Не удалось открыть материал. Обновите страницу и попробуйте ещё раз.';}
  };
 })();
