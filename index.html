@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#153b30">
 <meta name="description" content="lecmedea.libary — комиксы, книги и материалы для чтения на шести полках.">
 <title>lecmedea.libary</title>
-<link rel="stylesheet" href="app.css?v=5">
+<link rel="stylesheet" href="app.css?v=6">
 <script src="https://st.max.ru/js/max-web-app.js"></script>
 </head>
 <body>
@@ -15,13 +15,13 @@
  <a class="nameplate" href="./" aria-label="lecmedea.libary — на все полки"><span class="mark" aria-hidden="true">LL</span><b>lecmedea.libary</b></a>
  <p class="mast-caption">Ваш кабинет для хорошего чтения</p>
  <div class="catalog-tools"><label class="search"><span>Найти на полках</span><input id="bookSearch" type="search" placeholder="Название, автор, описание" autocomplete="off"></label><p id="catalogCount" role="status">Открываем библиотеку…</p></div>
- <nav class="shelf-tabs" aria-label="Полки"><a href="#shelf-comics">Комиксы</a><a href="#shelf-fiction">Художественная</a><a href="#shelf-work">Рабочая</a><a href="#shelf-ai">Об ИИ</a><a href="#shelf-hiphop">Хип-хоп</a><a href="#shelf-mix">Энциклопедия</a><a href="#shelf-channels">Наши каналы</a></nav>
+ <nav class="shelf-tabs" aria-label="Полки"><a href="#shelf-comics">Комиксы</a><a href="#shelf-fiction">Художественная</a><a href="#shelf-work">Рабочая</a><a href="#shelf-manga">Манга</a><a href="#shelf-ai">Об ИИ</a><a href="#shelf-hiphop">Хип-хоп</a><a href="#shelf-mix">Энциклопедия</a><a href="#shelf-channels">Наши каналы</a></nav>
 </header>
 <main id="shelf" tabindex="-1" aria-label="Библиотечные полки"><p class="loading">Открываем двери кабинета…</p></main>
 <section id="reader" class="reader" hidden aria-label="Страница произведения"></section>
-<footer class="hearth" id="hearth"><div class="hearth-scene"><img src="assets/fireplace.webp" width="1672" height="941" alt="Горящий камин в кабинете с зелёными обоями и резным деревянным порталом" loading="lazy"><div class="hearth-flame" aria-hidden="true"></div></div><div class="hearth-note"><p>Хорошая история. Тёплый вечер.<br><span>Останьтесь ещё на одну главу.</span></p><button id="fireMotion" type="button" aria-pressed="false">Остановить анимацию камина</button></div></footer>
+<footer class="hearth" id="hearth"><div class="hearth-scene"><img src="assets/fireplace.webp" width="1672" height="941" alt="Горящий камин в кабинете с зелёными обоями и резным деревянным порталом" loading="lazy"><div class="hearth-flame" aria-hidden="true"></div></div><div class="hearth-note"><p>Хорошая история. Тёплый вечер.<br><span>Останьтесь ещё на одну главу.</span></p></div></footer>
 <svg class="effect-defs" aria-hidden="true"><defs><filter id="fire-heat"><feTurbulence type="fractalNoise" baseFrequency=".014 .055" numOctaves="2" seed="9"><animate attributeName="baseFrequency" values=".014 .055;.018 .065;.014 .055" dur="3.2s" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
-<script src="pdf-reader.js?v=2"></script>
-<script src="app.js?v=5"></script>
+<script src="pdf-reader.js?v=3"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
