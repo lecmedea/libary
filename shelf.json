@@ -60,6 +60,21 @@
       "cover": true,
       "pdf_url": "media/books/b945b8e0f4bf64b40b4fa9e62f03bd6e6.pdf",
       "cover_url": "media/covers/b945b8e0f4bf64b40b4fa9e62f03bd6e6.jpg"
+    },
+    {
+      "id": "bad5b68c0ed7a45eea29968d5563bbf57",
+      "title": "«Веном» №5 (Venom #5) • Marvel Comics, 2017",
+      "author": "",
+      "issue": "",
+      "description": "Человек-паук вступает в бой с Веномом. Но под знакомой чёрной оболочкой теперь Ли Прайс, и сам симбиот не на его стороне. Пока Ли пытается удержать контроль, у Паука появляется шанс разлучить их.",
+      "shelf": "comics",
+      "year": "15 марта 2017 года",
+      "authors": "",
+      "writers": "Майк Коста",
+      "artists": "Рисунок: Херардо Сандоваль / Цвет: Доно Санчес-Альмара",
+      "cover": true,
+      "pdf_url": "media/books/bad5b68c0ed7a45eea29968d5563bbf57.pdf",
+      "cover_url": "media/covers/bad5b68c0ed7a45eea29968d5563bbf57.jpg"
     }
   ],
   "clips": [],
@@ -501,5 +516,5 @@
     }
   ],
   "network_revision": "a77c32f9f0b8a53ef619cae881b144aac18d8a78ad4af30ada05902a9f4736db",
-  "revision": "116b8c258388d86e6f4220ede74a06db0bad6b5f562473d0e1bf5b09070df2ba"
+  "revision": "edb3c93b14ae758a8023422b56a8b631ba556edcd41623c9b99d574dac1beb7d"
 }
