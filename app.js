@@ -41,13 +41,27 @@ function showItem(data,item,push=false){
  readerNode.innerHTML=`<button type="button" class="back" id="shelfBack">← На все полки</button>${content}`;
  document.querySelector('#shelfBack').addEventListener('click',()=>backToShelves(data));
  if(book&&window.LLpdfMount)window.LLpdfMount(document.querySelector('#pdfDocument'),mediaUrl(book.pdf_url,'media/book/'+book.id));
- const expand=document.querySelector('#pdfExpand');if(expand)expand.addEventListener('click',()=>{
-  const active=readerNode.classList.toggle('pdf-expanded');expand.setAttribute('aria-pressed',String(active));expand.textContent=active?'Закрыть полный экран':'Читать комикс';
-  document.body.classList.toggle('comic-fullscreen',active);
-  if(active){try{const request=readerNode.requestFullscreen||readerNode.webkitRequestFullscreen;if(request)Promise.resolve(request.call(readerNode)).catch(()=>{});}catch{}}
-  else if(document.fullscreenElement||document.webkitFullscreenElement){try{Promise.resolve((document.exitFullscreen||document.webkitExitFullscreen).call(document)).catch(()=>{});}catch{}}
-  window.dispatchEvent?.(new Event('ll-reader-resize'));
+ const expand=document.querySelector('#pdfExpand');
+ const note=document.createElement('p');note.className='fullscreen-note';note.hidden=true;note.setAttribute('role','status');readerNode.appendChild(note);
+ const outside=document.createElement('a');outside.className='external-reader';outside.textContent='Открыть в браузере';outside.target='_blank';outside.rel='noopener noreferrer';
+ const externalURL=bookLocation(item);externalURL.searchParams.set('reader','1');outside.href=externalURL.href;
+ outside.addEventListener('click',event=>{if(window.WebApp?.initData&&typeof window.WebApp.openLink==='function'){event.preventDefault();Promise.resolve(window.WebApp.openLink(outside.href)).catch(()=>{note.hidden=false;note.textContent='Не удалось открыть браузер. Откройте ссылку через меню MAX.';});}});
+ if(expand)expand.parentElement.appendChild(outside);
+ function expanded(active){readerNode.classList.toggle('pdf-expanded',active);document.body.classList.toggle('comic-fullscreen',active);if(expand){expand.setAttribute('aria-pressed',String(active));expand.textContent=active?'Закрыть полный экран':'Читать комикс';}window.dispatchEvent?.(new Event('ll-reader-resize'));}
+ window.LLrequestReaderFullscreen=()=>{
+  expanded(true);note.hidden=true;
+  if(document.fullscreenElement||document.webkitFullscreenElement)return;
+  const request=readerNode.requestFullscreen||readerNode.webkitRequestFullscreen;
+  const fallback=()=>{note.hidden=false;note.textContent='Этот клиент не разрешает полный экран устройства. Откройте материал в браузере и нажмите ⛶.';};
+  if(!request){fallback();return;}
+  try{Promise.resolve(request.call(readerNode)).catch(fallback);}catch{fallback();}
+ };
+ if(expand)expand.addEventListener('click',()=>{
+  if(!readerNode.classList.contains('pdf-expanded')){window.LLrequestReaderFullscreen();return;}
+  expanded(false);note.hidden=true;
+  if(document.fullscreenElement||document.webkitFullscreenElement){try{Promise.resolve((document.exitFullscreen||document.webkitExitFullscreen).call(document)).catch(()=>{});}catch{}}
  });
+ if(book&&new URLSearchParams(location.search).get('reader')==='1')expanded(true);
  readerNode.scrollIntoView({behavior:'auto',block:'start'});document.title=title+' — lecmedea.libary';
 }
 shelfNode.addEventListener('click',event=>{
