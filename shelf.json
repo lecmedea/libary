@@ -421,6 +421,142 @@
       "sealed": false,
       "pdf_url": "media/books/b8ba578cd6aa7464593b5526f026e1906.pdf",
       "cover_url": "media/covers/b8ba578cd6aa7464593b5526f026e1906.jpg"
+    },
+    {
+      "id": "b84641ba7ec974c6d8f349139bad21337",
+      "title": "Ночь в Лиссабоне",
+      "author": "Эрих Мария Ремарк",
+      "issue": "",
+      "description": "В военном Лиссабоне незнакомец предлагает беженцу два билета на корабль в обмен на одну ночь разговора. Рассказ о любви, изгнании и попытке сохранить человеческое достоинство перед лицом катастрофы. Год первой публикации романа: 1962. Год данного электронного издания в PDF не указан.",
+      "shelf": "fiction",
+      "year": "1962 (оригинал)",
+      "authors": "Эрих Мария Ремарк",
+      "writers": "",
+      "artists": "",
+      "release_at": 0.0,
+      "cover": true,
+      "sealed": false,
+      "pdf_url": "media/books/b84641ba7ec974c6d8f349139bad21337.pdf",
+      "cover_url": "media/covers/b84641ba7ec974c6d8f349139bad21337.jpg"
+    },
+    {
+      "id": "b843c1a5fb6974a10885dfe3bc072dbe7",
+      "title": "Титан",
+      "author": "Теодор Драйзер",
+      "issue": "",
+      "description": "Вторая часть «Трилогии желания». Фрэнк Каупервуд начинает новую деловую жизнь в Чикаго: борьба за транспортные компании переплетается с политикой, личными страстями и ценой успеха. Год первой публикации романа: 1914. Год данного электронного издания в PDF не указан.",
+      "shelf": "fiction",
+      "year": "1914 (оригинал)",
+      "authors": "Теодор Драйзер",
+      "writers": "",
+      "artists": "",
+      "release_at": 0.0,
+      "cover": true,
+      "sealed": false,
+      "pdf_url": "media/books/b843c1a5fb6974a10885dfe3bc072dbe7.pdf",
+      "cover_url": "media/covers/b843c1a5fb6974a10885dfe3bc072dbe7.jpg"
+    },
+    {
+      "id": "b60d68f34c207436f810d9d88521993df",
+      "title": "Стоик",
+      "author": "Теодор Драйзер",
+      "issue": "",
+      "description": "Заключительная часть «Трилогии желания». Поздние годы Фрэнка Каупервуда, его лондонские проекты и отношения с Беренис становятся размышлением о власти денег, искусстве и смысле прожитой жизни. Год первой публикации романа: 1947. Год данного электронного издания в PDF не указан.",
+      "shelf": "fiction",
+      "year": "1947 (оригинал)",
+      "authors": "Теодор Драйзер",
+      "writers": "",
+      "artists": "",
+      "release_at": 0.0,
+      "cover": true,
+      "sealed": false,
+      "pdf_url": "media/books/b60d68f34c207436f810d9d88521993df.pdf",
+      "cover_url": "media/covers/b60d68f34c207436f810d9d88521993df.jpg"
+    },
+    {
+      "id": "b5e5dea11c659412d8168f385563923ab",
+      "title": "Сестра Керри",
+      "author": "Теодор Драйзер",
+      "issue": "",
+      "description": "Молодая Каролина Мибер приезжает в Чикаго в поисках самостоятельной жизни. История её пути к театральной сцене раскрывает соблазны большого города, социальное неравенство и непрочность благополучия. Год первой публикации романа: 1900. Год данного электронного издания в PDF не указан.",
+      "shelf": "fiction",
+      "year": "1900 (оригинал)",
+      "authors": "Теодор Драйзер",
+      "writers": "",
+      "artists": "",
+      "release_at": 0.0,
+      "cover": true,
+      "sealed": false,
+      "pdf_url": "media/books/b5e5dea11c659412d8168f385563923ab.pdf",
+      "cover_url": "media/covers/b5e5dea11c659412d8168f385563923ab.jpg"
+    },
+    {
+      "id": "b65b7c106eedf4ff085b99b9b8ab934c8",
+      "title": "На Западном фронте без перемен",
+      "author": "Эрих Мария Ремарк",
+      "issue": "",
+      "description": "Пауль Боймер и его школьные товарищи отправляются на Первую мировую войну. Фронтовые будни, дружба и утраты постепенно разрушают представления о славе и будущем. Антивоенный роман о потерянном поколении. Год первой публикации романа: 1929. Год данного электронного издания в PDF не указан.",
+      "shelf": "fiction",
+      "year": "1929 (оригинал)",
+      "authors": "Эрих Мария Ремарк",
+      "writers": "",
+      "artists": "",
+      "release_at": 0.0,
+      "cover": true,
+      "sealed": false,
+      "pdf_url": "media/books/b65b7c106eedf4ff085b99b9b8ab934c8.pdf",
+      "cover_url": "media/covers/b65b7c106eedf4ff085b99b9b8ab934c8.jpg"
+    },
+    {
+      "id": "b40bf5ab0eb964b85ac6b76b8a918df01",
+      "title": "Американская трагедия",
+      "author": "Теодор Драйзер",
+      "issue": "",
+      "description": "Клайд Грифитс мечтает вырваться из бедности и попасть в высшее общество. Столкновение честолюбия, любви и страха приводит его к нравственному выбору с необратимыми последствиями. Год первой публикации романа: 1925. Год данного электронного издания в PDF не указан.",
+      "shelf": "fiction",
+      "year": "1925 (оригинал)",
+      "authors": "Теодор Драйзер",
+      "writers": "",
+      "artists": "",
+      "release_at": 0.0,
+      "cover": true,
+      "sealed": false,
+      "pdf_url": "media/books/b40bf5ab0eb964b85ac6b76b8a918df01.pdf",
+      "cover_url": "media/covers/b40bf5ab0eb964b85ac6b76b8a918df01.jpg"
+    },
+    {
+      "id": "b2688f7e47b944e4bb9fc10e3f09a3333",
+      "title": "Финансист",
+      "author": "Теодор Драйзер",
+      "issue": "",
+      "description": "Первая часть «Трилогии желания». Молодой Фрэнк Каупервуд строит карьеру в Филадельфии, осваивая банковское дело и биржевые операции. Финансовый кризис испытывает его расчётливость, амбиции и отношения с людьми. Год первой публикации романа: 1912. Год данного электронного издания в PDF не указан.",
+      "shelf": "fiction",
+      "year": "1912 (оригинал)",
+      "authors": "Теодор Драйзер",
+      "writers": "",
+      "artists": "",
+      "release_at": 0.0,
+      "cover": true,
+      "sealed": false,
+      "pdf_url": "media/books/b2688f7e47b944e4bb9fc10e3f09a3333.pdf",
+      "cover_url": "media/covers/b2688f7e47b944e4bb9fc10e3f09a3333.jpg"
+    },
+    {
+      "id": "b99db41fa71ca4317b6f2849bee4b45f9",
+      "title": "Триумфальная арка",
+      "author": "Эрих Мария Ремарк",
+      "issue": "",
+      "description": "Париж накануне Второй мировой войны. Хирург-беженец Равик живёт без документов, работает под чужими именами и пытается обрести близость и опору в мире, где прошлое не отпускает. Издатель: AST Publishers, 2017. Перевод: М. Л. Рудницкий, 2014.",
+      "shelf": "fiction",
+      "year": "2017",
+      "authors": "Эрих Мария Ремарк",
+      "writers": "",
+      "artists": "",
+      "release_at": 0.0,
+      "cover": true,
+      "sealed": false,
+      "pdf_url": "media/books/b99db41fa71ca4317b6f2849bee4b45f9.pdf",
+      "cover_url": "media/covers/b99db41fa71ca4317b6f2849bee4b45f9.jpg"
     }
   ],
   "clips": [],
@@ -433,7 +569,7 @@
       "name": "🕷️ DAILY BUGLE: Человек-паук 🕸️",
       "url": "https://max.ru/channel_Kanalr",
       "subscribers": 30,
-      "checked_at": 1796330575.209144,
+      "checked_at": 1796339647.44487,
       "avatar": true,
       "avatar_url": "media/channels/ndb24aee31ae4a95928543417e51ec30b.webp"
     },
@@ -442,7 +578,7 @@
       "name": "GTA 6",
       "url": "https://max.ru/channel_gta_7",
       "subscribers": 29,
-      "checked_at": 1796330565.421004,
+      "checked_at": 1796339634.1063838,
       "avatar": true,
       "avatar_url": "media/channels/nb98959f73c1d4707792987df81b45c00.webp"
     },
@@ -451,7 +587,7 @@
       "name": "MARVEL RIVALS: СОБИРАЕМ ПАТИ",
       "url": "https://max.ru/channel_Kanalel",
       "subscribers": 29,
-      "checked_at": 1796330570.911223,
+      "checked_at": 1796339642.384605,
       "avatar": true,
       "avatar_url": "media/channels/n19f3ae76725f67eeec24edfb529761b3.webp"
     },
@@ -460,7 +596,7 @@
       "name": "🎯 STANDOFF 2 | СТАНДОФФ 2 🔥",
       "url": "https://max.ru/channel_standoff_two",
       "subscribers": 29,
-      "checked_at": 1796330577.875145,
+      "checked_at": 1796339652.8423371,
       "avatar": true,
       "avatar_url": "media/channels/n7918217885f5ed8b71ff8c3d6987b4e1.webp"
     },
@@ -469,7 +605,7 @@
       "name": "Новости с Китай-Города",
       "url": "https://max.ru/channel_kanalf",
       "subscribers": 26,
-      "checked_at": 1796330576.16112,
+      "checked_at": 1796339649.718231,
       "avatar": true,
       "avatar_url": "media/channels/n284fc904178af9135860cc147287281e.webp"
     },
@@ -478,7 +614,7 @@
       "name": "🏙 СВАО МОСКВА | НОВОСТИ И СОБЫТИЯ 📍",
       "url": "https://max.ru/channel_svao_go",
       "subscribers": 26,
-      "checked_at": 1796330578.286541,
+      "checked_at": 1796339652.741205,
       "avatar": true,
       "avatar_url": "media/channels/n4072539d5ddbd113c161d821d9067597.webp"
     },
@@ -487,7 +623,7 @@
       "name": "Counter-Strike 2",
       "url": "https://max.ru/channel_counter_strike2",
       "subscribers": 25,
-      "checked_at": 1796330507.577458,
+      "checked_at": 1796339634.0731719,
       "avatar": true,
       "avatar_url": "media/channels/n238b27cdfdf09cf2dfc2cae046a1ea25.webp"
     },
@@ -496,7 +632,7 @@
       "name": "MINECRAFT: НОВЫЙ ВЗГЛЯД",
       "url": "https://max.ru/channel_kanalfo",
       "subscribers": 25,
-      "checked_at": 1796330567.592026,
+      "checked_at": 1796339639.500031,
       "avatar": true,
       "avatar_url": "media/channels/naab8da6df3dff6002068d8bbba7be21b.webp"
     },
@@ -505,7 +641,7 @@
       "name": "ААА, ЭТО ЖИЗА",
       "url": "https://max.ru/channel_kanalp",
       "subscribers": 25,
-      "checked_at": 1796330572.833245,
+      "checked_at": 1796339644.329681,
       "avatar": true,
       "avatar_url": "media/channels/nd7a4387b9f9450e0f96f6fbb18d6f325.webp"
     },
@@ -514,7 +650,7 @@
       "name": "FIFA: ГОЛ НА 90+",
       "url": "https://max.ru/channel_Kanal10",
       "subscribers": 24,
-      "checked_at": 1796330569.77063,
+      "checked_at": 1796339641.418123,
       "avatar": true,
       "avatar_url": "media/channels/n14f72bd1e0e7907b615f35afde5d7405.webp"
     },
@@ -523,7 +659,7 @@
       "name": "ГЕНШИН: СКРЫТЫЙ КВЕСТ",
       "url": "https://max.ru/channel_Kanal9",
       "subscribers": 23,
-      "checked_at": 1796330569.793511,
+      "checked_at": 1796339641.499257,
       "avatar": true,
       "avatar_url": "media/channels/n79393b888af743e173ab32fc64e062b1.webp"
     },
@@ -532,7 +668,7 @@
       "name": "🥗 БЮДЖЕТНО И ВКУСНО",
       "url": "https://max.ru/channel_Kanalx",
       "subscribers": 21,
-      "checked_at": 1796330574.156928,
+      "checked_at": 1796339645.452978,
       "avatar": true,
       "avatar_url": "media/channels/n083923d0f1c4c65f593560ad972704f6.webp"
     },
@@ -541,7 +677,7 @@
       "name": "ТОТ САМЫЙ ВИДЕОПОТОК ПРИКОЛОВ 🤪",
       "url": "https://max.ru/channel_satiraihumor",
       "subscribers": 16,
-      "checked_at": 1796330566.55898,
+      "checked_at": 1796339635.2957702,
       "avatar": true,
       "avatar_url": "media/channels/nc4c510528ed10095055013463a32eefc.webp"
     },
@@ -550,7 +686,7 @@
       "name": "СВО | Новости с передовой❗️",
       "url": "https://max.ru/channel_cronic",
       "subscribers": 11,
-      "checked_at": 1796330566.555508,
+      "checked_at": 1796339635.360088,
       "avatar": true,
       "avatar_url": "media/channels/nd6cf44a22f1276567886e2a6012e3b36.webp"
     },
@@ -559,7 +695,7 @@
       "name": "⚡ МАЙОР ГРОМ | ВСЕЛЕННАЯ",
       "url": "https://max.ru/channel_kanalq",
       "subscribers": 10,
-      "checked_at": 1796330576.9796429,
+      "checked_at": 1796339650.719711,
       "avatar": true,
       "avatar_url": "media/channels/nb3116d456bac326912309bf2e1cb2cb7.webp"
     },
@@ -568,7 +704,7 @@
       "name": "ИНТЕРЕСНЫЕ ЗНАНИЯ 🎓",
       "url": "https://max.ru/channel_thevata",
       "subscribers": 9,
-      "checked_at": 1796330566.5110989,
+      "checked_at": 1796339635.35619,
       "avatar": true,
       "avatar_url": "media/channels/n9a4378afc8743fa9a4c32c5ba029ca52.webp"
     },
@@ -577,7 +713,7 @@
       "name": "Нейросети",
       "url": "https://max.ru/channel_ai_llm",
       "subscribers": 9,
-      "checked_at": 1796330507.57282,
+      "checked_at": 1796339633.103847,
       "avatar": true,
       "avatar_url": "media/channels/n5f14278277522e024dd860f764563f65.webp"
     },
@@ -586,7 +722,7 @@
       "name": "РОБЛОКС НА СВЯЗИ",
       "url": "https://max.ru/channel_kanalth",
       "subscribers": 8,
-      "checked_at": 1796330567.5781288,
+      "checked_at": 1796339637.225915,
       "avatar": true,
       "avatar_url": "media/channels/n3b0d6af122ec90f21b5c029f28dfaae2.webp"
     },
@@ -595,7 +731,7 @@
       "name": "🍕 ЖРАТЬ ЗА 10 МИНУТ",
       "url": "https://max.ru/channel_kanals",
       "subscribers": 8,
-      "checked_at": 1796330573.904752,
+      "checked_at": 1796339645.41095,
       "avatar": true,
       "avatar_url": "media/channels/ndfae4213c5c6db15099fe7ec33c6708b.webp"
     },
@@ -604,7 +740,7 @@
       "name": "🏙️ НЕДВИЖИМОСТЬ ЕКБ / ПОКУПКА / ПРОДАЖА / АРЕНДА / СДАТЬ / СНЯТЬ / ЕКАТЕРИНБУРГ И СВЕРДЛОВСКАЯ ОБЛАСТЬ 🏡",
       "url": "https://max.ru/channel_nedvizka_96",
       "subscribers": 8,
-      "checked_at": 1796330579.4160142,
+      "checked_at": 1796339654.909424,
       "avatar": true,
       "avatar_url": "media/channels/n550aada8f4b802610f95b0e3a11e0a4b.webp"
     },
@@ -613,7 +749,7 @@
       "name": "Бесплатные ИИ",
       "url": "https://max.ru/channel_ai_free",
       "subscribers": 7,
-      "checked_at": 1796329667.787434,
+      "checked_at": 1796339633.057046,
       "avatar": true,
       "avatar_url": "media/channels/n016b2f8ea009289068e68ee15d57557a.webp"
     },
@@ -622,7 +758,7 @@
       "name": "ГЕЙМЕРСКИЙ РАДАР",
       "url": "https://max.ru/channel_Kanalg",
       "subscribers": 7,
-      "checked_at": 1796330571.841975,
+      "checked_at": 1796339643.2857192,
       "avatar": true,
       "avatar_url": "media/channels/n6c16dad1d257f469e63a524fcf3639ff.webp"
     },
@@ -631,7 +767,7 @@
       "name": "НА ХАЙПЕ | GAMES",
       "url": "https://max.ru/channel_Kanalk",
       "subscribers": 7,
-      "checked_at": 1796330572.045928,
+      "checked_at": 1796339643.3710022,
       "avatar": true,
       "avatar_url": "media/channels/n3ce2b334e21c676e50774a8f9f95f06e.webp"
     },
@@ -640,7 +776,7 @@
       "name": "ПОСЛЕ КАТКТИ 🕹",
       "url": "https://max.ru/channel_kanaltw",
       "subscribers": 7,
-      "checked_at": 1796330567.56912,
+      "checked_at": 1796339639.505038,
       "avatar": true,
       "avatar_url": "media/channels/n46aaacfacfb28e5925903a164b523a81.webp"
     },
@@ -649,7 +785,7 @@
       "name": "⚡ ЭДИТЫ БЕЗ ТОРМОЗОВ",
       "url": "https://max.ru/channel_kanalz",
       "subscribers": 7,
-      "checked_at": 1796330577.118827,
+      "checked_at": 1796339651.8314948,
       "avatar": true,
       "avatar_url": "media/channels/nf5b9492918524d3c01b4be019c843a47.webp"
     },
@@ -658,7 +794,7 @@
       "name": "🍳 КУХНЯ НА СКИЛЛЕ",
       "url": "https://max.ru/channel_Kanalv",
       "subscribers": 7,
-      "checked_at": 1796330574.976326,
+      "checked_at": 1796339646.431531,
       "avatar": true,
       "avatar_url": "media/channels/ncdf13b8c74f3fc6dabb5d0e33221befe.webp"
     },
@@ -667,7 +803,7 @@
       "name": "🎤 ТРЕШТОК АРЕНА",
       "url": "https://max.ru/channel_Kanall",
       "subscribers": 7,
-      "checked_at": 1796330575.159507,
+      "checked_at": 1796339647.447157,
       "avatar": true,
       "avatar_url": "media/channels/ncede47ae0121a0d2faf597a4c413c2fa.webp"
     },
@@ -676,7 +812,7 @@
       "name": "🐺 ОКТАГОННЫЙ ДВИЖ",
       "url": "https://max.ru/channel_kanaka",
       "subscribers": 7,
-      "checked_at": 1796330573.102775,
+      "checked_at": 1796339644.4016051,
       "avatar": true,
       "avatar_url": "media/channels/ne00f397655911955f54a24e9711011e5.webp"
     },
@@ -685,7 +821,7 @@
       "name": "💜 ДОРОГОЙ, ЗАЙДИ ПО ПУТИ НА WILDBERRIES 🛍",
       "url": "https://max.ru/channel_wildberries_1",
       "subscribers": 7,
-      "checked_at": 1796330577.25789,
+      "checked_at": 1796339651.8335638,
       "avatar": true,
       "avatar_url": "media/channels/n52cfb46494e8dc196851e49151a3264f.webp"
     },
@@ -694,7 +830,7 @@
       "name": "🔥 ПОП-ММА НА МАКСЕ",
       "url": "https://max.ru/channel_kanalu",
       "subscribers": 7,
-      "checked_at": 1796330575.992523,
+      "checked_at": 1796339649.719796,
       "avatar": true,
       "avatar_url": "media/channels/nb4d5a1d21c87351e74743388081c87e4.webp"
     },
@@ -703,7 +839,7 @@
       "name": "🧶 ПЕТЛЯ ЗАЛЕТЕЛА",
       "url": "https://max.ru/channel_Kanald",
       "subscribers": 6,
-      "checked_at": 1796330574.239776,
+      "checked_at": 1796339645.362143,
       "avatar": true,
       "avatar_url": "media/channels/n53347aa82bddfb4acebbd01b777d1fef.webp"
     },
@@ -712,7 +848,7 @@
       "name": "Rocket League: В ДЕВЯТКУ",
       "url": "https://max.ru/channel_Kanalte",
       "subscribers": 4,
-      "checked_at": 1796330570.7302232,
+      "checked_at": 1796339642.3409998,
       "avatar": true,
       "avatar_url": "media/channels/n33371cf076058c472769b38286f058ad.webp"
     },
@@ -721,7 +857,7 @@
       "name": "БРАВЛ: УЛЬТА ГОТОВА",
       "url": "https://max.ru/channel_Kanalsi",
       "subscribers": 4,
-      "checked_at": 1796330568.599479,
+      "checked_at": 1796339640.386035,
       "avatar": true,
       "avatar_url": "media/channels/nfe5f27e5a5960ca2a68e699bed1c3bcc.webp"
     },
@@ -730,7 +866,7 @@
       "name": "ВАЛИК: ЭЙС НА РАУНД",
       "url": "https://max.ru/channel_Kanalse",
       "subscribers": 4,
-      "checked_at": 1796330568.6929011,
+      "checked_at": 1796339640.473763,
       "avatar": true,
       "avatar_url": "media/channels/n4846a11453032b1e3fd496caf8bef82c.webp"
     },
@@ -739,7 +875,7 @@
       "name": "ФОРТНАЙТ: В БУШЕ",
       "url": "https://max.ru/channel_kanalfi",
       "subscribers": 4,
-      "checked_at": 1796330568.696704,
+      "checked_at": 1796339640.41211,
       "avatar": true,
       "avatar_url": "media/channels/n68415da3dd0fc96e683102421b2e0969.webp"
     },
@@ -748,7 +884,7 @@
       "name": "💸 ЛЬГОТЫ И ПОСОБИЯ (Полезный канал)",
       "url": "https://max.ru/channel_moydom96",
       "subscribers": 4,
-      "checked_at": 1796330580.2756858,
+      "checked_at": 1796339658.003395,
       "avatar": true,
       "avatar_url": "media/channels/nb3940b5820bf57a5369e38e5b8e7dda8.webp"
     },
@@ -757,7 +893,7 @@
       "name": "PUBG MOBILE: ЗОНА",
       "url": "https://max.ru/channel_Kanalei",
       "subscribers": 3,
-      "checked_at": 1796330569.671647,
+      "checked_at": 1796339641.310157,
       "avatar": true,
       "avatar_url": "media/channels/ndde121bdb4118c0c3e79f7e5a6b5cd4a.webp"
     },
@@ -766,7 +902,7 @@
       "name": "БРЕЙНРОТ NEWS",
       "url": "https://max.ru/channel_Kanalt",
       "subscribers": 3,
-      "checked_at": 1796330571.1321568,
+      "checked_at": 1796339642.4555168,
       "avatar": true,
       "avatar_url": "media/channels/n1e8fbe24a4a09542c290c78dedf44cfa.webp"
     },
@@ -775,7 +911,7 @@
       "name": "ИИчница",
       "url": "https://max.ru/channel_iicnica",
       "subscribers": 3,
-      "checked_at": 1796330565.353956,
+      "checked_at": 1796339634.1713972,
       "avatar": true,
       "avatar_url": "media/channels/n4edd11e7a5c22a1e3eb620c7cd9ad163.webp"
     },
@@ -784,7 +920,7 @@
       "name": "Каталог Нейронок доступных без vpn и с vpn",
       "url": "https://max.ru/channel_ii_katalog",
       "subscribers": 3,
-      "checked_at": 1796330565.41948,
+      "checked_at": 1796339633.1056168,
       "avatar": true,
       "avatar_url": "media/channels/nb467a89b24b45026fde619205adc6406.webp"
     },
@@ -793,7 +929,7 @@
       "name": "КРИНЖ-КОНТРОЛЬ",
       "url": "https://max.ru/channel_kanalw",
       "subscribers": 3,
-      "checked_at": 1796330572.21238,
+      "checked_at": 1796339643.443676,
       "avatar": true,
       "avatar_url": "media/channels/nc833dd7fad0d8bc2ccde51b9a0bc7e62.webp"
     },
@@ -802,7 +938,7 @@
       "name": "⛩️ АНИМЕ НА МАКСИМАЛКАХ",
       "url": "https://max.ru/channel_kanaln",
       "subscribers": 3,
-      "checked_at": 1796330576.1423092,
+      "checked_at": 1796339648.382272,
       "avatar": true,
       "avatar_url": "media/channels/nfe19b9e4ce1914033f5fca0046b07928.webp"
     },
@@ -811,7 +947,7 @@
       "name": "🎥 ЗАКУЛИСЬЕ ФАЙТА",
       "url": "https://max.ru/channel_kanale",
       "subscribers": 3,
-      "checked_at": 1796330573.2531369,
+      "checked_at": 1796339644.45429,
       "avatar": true,
       "avatar_url": "media/channels/n4228ffa2846d4b685ba7db72025eb9af.webp"
     },
@@ -820,7 +956,7 @@
       "name": "🏙️ НЕДВИЖИМОСТЬ МСК / ПОКУПКА / ПРОДАЖА / АРЕНДА / СДАТЬ / СНЯТЬ / МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ 🏡",
       "url": "https://max.ru/channel_kvartirka_renta",
       "subscribers": 3,
-      "checked_at": 1796330579.682314,
+      "checked_at": 1796339654.7868822,
       "avatar": true,
       "avatar_url": "media/channels/nd6b9cbc627283537fb3e1e34eab59518.webp"
     },
@@ -829,7 +965,7 @@
       "name": "🐂 БЫКИ И МЕДВЕДИ | БИРЖА",
       "url": "https://max.ru/channel_kottedjik96",
       "subscribers": 3,
-      "checked_at": 1796330580.345737,
+      "checked_at": 1796339657.1395772,
       "avatar": true,
       "avatar_url": "media/channels/nc61642d79086de6534f0fedfc379f5c0.webp"
     },
@@ -838,7 +974,7 @@
       "name": "💼 ПРО БИЗНЕС | ПРО ДЕНЬГИ | ПРО РОСТ | ПРО МОТИВАЦИЮ 💼",
       "url": "https://max.ru/channel_stroy96",
       "subscribers": 3,
-      "checked_at": 1796330580.609068,
+      "checked_at": 1796339658.005127,
       "avatar": true,
       "avatar_url": "media/channels/n236b3ff0136697403c76b91466487300.webp"
     },
@@ -847,7 +983,7 @@
       "name": "🔥 OZON • WILDBERRIES • ЯНДЕКС МАРКЕТ | СКИДКИ 🛒",
       "url": "https://max.ru/channel_ozon_wildberries_yandex",
       "subscribers": 3,
-      "checked_at": 1796330579.1910112,
+      "checked_at": 1796339654.9075358,
       "avatar": true,
       "avatar_url": "media/channels/nf0051397cc84b4de5c6f0b57bc9a080d.webp"
     },
@@ -856,12 +992,12 @@
       "name": "🛍 OZON | СЕКРЕТЫ И СКИДКИ 🔥",
       "url": "https://max.ru/channel_ozon_go",
       "subscribers": 3,
-      "checked_at": 1796330578.28806,
+      "checked_at": 1796339652.963237,
       "avatar": true,
       "avatar_url": "media/channels/n382a54db8d6963de2fc2452ebd200773.webp"
     }
   ],
   "network_revision": "df188ac062cd921683d1240ce0ddbd6611a3cc0d2f9c41378f19a708dc684442",
   "next_release_at": 1796382000.0,
-  "revision": "04b4db8247e62b3bbe6d4e76cb773c955df28cf7cf0e4063335ee51f67764dfd"
+  "revision": "a2d7f6633e4ca41bcc63054b2b21511850e07c3d588491c5402f08b4b2065835"
 }
