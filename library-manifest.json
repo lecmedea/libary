@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "revision": "d9062a6d3560fc883559df5849aba6c632cd4541cd0d247a52e40bc50ddf38c6",
+  "revision": "b670e2d8f0d4fdb8a721e4c5a9d09e11eb8528050ddfa73383a61cbd8b7dbee3",
   "files": {
+    "media/books/b49dcb21a0cbc426e83adb2be259309b4.pdf": {
+      "sha": "dd9f506ddd811fe533a691c4fd204f41ed70dd23",
+      "size": 21771437
+    },
+    "media/covers/b49dcb21a0cbc426e83adb2be259309b4.jpg": {
+      "sha": "58d606190ec51d5f5c4416b00dfec28b7cbba37f",
+      "size": 140542
+    },
     "media/books/b750ccd4865dc456db64afea2632ec392.pdf": {
       "sha": "32a3703adec3f050347ffb874e95584cce248beb",
       "size": 11071758
