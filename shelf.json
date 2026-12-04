@@ -37,18 +37,19 @@
     },
     {
       "id": "bdca9405b9f6a464e81a076ad7b23329b",
-      "title": "",
+      "title": "«Веном» №3 (Venom #3) • Marvel Comics, 2017",
       "author": "",
       "issue": "",
-      "description": "",
+      "description": "ФБР выходит на Ли Прайса и узнаёт, что он новый носитель Венома. Когда в дело вмешивается поджигатель Файрбаг, симбиот пытается вырваться из-под контроля Ли. Но бросить носителя в беде оказывается не так просто.",
       "shelf": "comics",
-      "year": "",
+      "year": "18 января 2017 года",
       "authors": "",
-      "writers": "",
-      "artists": "",
+      "writers": "Майк Коста",
+      "artists": "Рисунок: Херардо Сандоваль / Цвет: Доно Санчес-Альмара",
       "release_at": 1796382000.0,
       "cover": true,
-      "sealed": true,
+      "sealed": false,
+      "pdf_url": "media/books/bdca9405b9f6a464e81a076ad7b23329b.pdf",
       "cover_url": "media/covers/bdca9405b9f6a464e81a076ad7b23329b.jpg"
     },
     {
@@ -596,7 +597,7 @@
       "name": "🎯 STANDOFF 2 | СТАНДОФФ 2 🔥",
       "url": "https://max.ru/channel_standoff_two",
       "subscribers": 29,
-      "checked_at": 1796380306.501608,
+      "checked_at": 1796381274.720428,
       "avatar": true,
       "avatar_url": "media/channels/n7918217885f5ed8b71ff8c3d6987b4e1.webp"
     },
@@ -614,7 +615,7 @@
       "name": "🏙 СВАО МОСКВА | НОВОСТИ И СОБЫТИЯ 📍",
       "url": "https://max.ru/channel_svao_go",
       "subscribers": 26,
-      "checked_at": 1796380307.497626,
+      "checked_at": 1796381276.0483499,
       "avatar": true,
       "avatar_url": "media/channels/n4072539d5ddbd113c161d821d9067597.webp"
     },
@@ -740,7 +741,7 @@
       "name": "🏙️ НЕДВИЖИМОСТЬ ЕКБ / ПОКУПКА / ПРОДАЖА / АРЕНДА / СДАТЬ / СНЯТЬ / ЕКАТЕРИНБУРГ И СВЕРДЛОВСКАЯ ОБЛАСТЬ 🏡",
       "url": "https://max.ru/channel_nedvizka_96",
       "subscribers": 8,
-      "checked_at": 1796380309.0310771,
+      "checked_at": 1796381280.8069499,
       "avatar": true,
       "avatar_url": "media/channels/n550aada8f4b802610f95b0e3a11e0a4b.webp"
     },
@@ -794,7 +795,7 @@
       "name": "⚡ ЭДИТЫ БЕЗ ТОРМОЗОВ",
       "url": "https://max.ru/channel_kanalz",
       "subscribers": 7,
-      "checked_at": 1796380306.5353339,
+      "checked_at": 1796381274.3562398,
       "avatar": true,
       "avatar_url": "media/channels/nf5b9492918524d3c01b4be019c843a47.webp"
     },
@@ -884,7 +885,7 @@
       "name": "💸 ЛЬГОТЫ И ПОСОБИЯ (Полезный канал)",
       "url": "https://max.ru/channel_moydom96",
       "subscribers": 4,
-      "checked_at": 1796380309.89242,
+      "checked_at": 1796381282.970355,
       "avatar": true,
       "avatar_url": "media/channels/nb3940b5820bf57a5369e38e5b8e7dda8.webp"
     },
@@ -956,7 +957,7 @@
       "name": "🏙️ НЕДВИЖИМОСТЬ МСК / ПОКУПКА / ПРОДАЖА / АРЕНДА / СДАТЬ / СНЯТЬ / МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ 🏡",
       "url": "https://max.ru/channel_kvartirka_renta",
       "subscribers": 3,
-      "checked_at": 1796380308.528234,
+      "checked_at": 1796381280.903747,
       "avatar": true,
       "avatar_url": "media/channels/nd6b9cbc627283537fb3e1e34eab59518.webp"
     },
@@ -965,7 +966,7 @@
       "name": "🐂 БЫКИ И МЕДВЕДИ | БИРЖА",
       "url": "https://max.ru/channel_kottedjik96",
       "subscribers": 3,
-      "checked_at": 1796380309.788831,
+      "checked_at": 1796381282.504918,
       "avatar": true,
       "avatar_url": "media/channels/nc61642d79086de6534f0fedfc379f5c0.webp"
     },
@@ -974,7 +975,7 @@
       "name": "💼 ПРО БИЗНЕС | ПРО ДЕНЬГИ | ПРО РОСТ | ПРО МОТИВАЦИЮ 💼",
       "url": "https://max.ru/channel_stroy96",
       "subscribers": 3,
-      "checked_at": 1796380310.741677,
+      "checked_at": 1796381282.18799,
       "avatar": true,
       "avatar_url": "media/channels/n236b3ff0136697403c76b91466487300.webp"
     },
@@ -983,7 +984,7 @@
       "name": "🔥 OZON • WILDBERRIES • ЯНДЕКС МАРКЕТ | СКИДКИ 🛒",
       "url": "https://max.ru/channel_ozon_wildberries_yandex",
       "subscribers": 3,
-      "checked_at": 1796380308.545865,
+      "checked_at": 1796381279.6227782,
       "avatar": true,
       "avatar_url": "media/channels/nf0051397cc84b4de5c6f0b57bc9a080d.webp"
     },
@@ -992,12 +993,12 @@
       "name": "🛍 OZON | СЕКРЕТЫ И СКИДКИ 🔥",
       "url": "https://max.ru/channel_ozon_go",
       "subscribers": 3,
-      "checked_at": 1796380307.641508,
+      "checked_at": 1796381275.956553,
       "avatar": true,
       "avatar_url": "media/channels/n382a54db8d6963de2fc2452ebd200773.webp"
     }
   ],
   "network_revision": "02c610302557e339930b7734730ad5646815776b0116a760f69db33fc9a78e3d",
-  "next_release_at": 1796382000.0,
-  "revision": "db708de7159ab5774a04301aed1f100b7d7f95fd12143a39b23dc6f229946302"
+  "next_release_at": 1796468400.0,
+  "revision": "885204bb9bae4acd14ea47affbd2c9fe46e51190b03c6b0f0269248d4eb1eaff"
 }
