@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "58ac68e40a20e18f8928e564814c7eb9e37fd76ae68510a915b34fc9b1ef7486",
+  "revision": "abcb3da71f544376cf31c6ca74ea26385bb538d60b864de3afa9ae8f8b845d34",
   "files": {
     "media/books/b750ccd4865dc456db64afea2632ec392.pdf": {
       "sha": "32a3703adec3f050347ffb874e95584cce248beb",
@@ -25,6 +25,10 @@
     "media/covers/bdca9405b9f6a464e81a076ad7b23329b.jpg": {
       "sha": "ff862b5619ef19e200e25a5d267bdeee44f0e3fe",
       "size": 274927
+    },
+    "media/books/b945b8e0f4bf64b40b4fa9e62f03bd6e6.pdf": {
+      "sha": "4de6be1c2e3e12a5c9b31aecfead62dee4ee4169",
+      "size": 12785863
     },
     "media/covers/b945b8e0f4bf64b40b4fa9e62f03bd6e6.jpg": {
       "sha": "d7bdde35fd820f1e3b442a4a9188a01752827fa4",
